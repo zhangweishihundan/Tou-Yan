@@ -1,0 +1,357 @@
+======================================================================
+报告数据抽检清单
+文件：reports/京东/京东-research-20261208.md
+总提取数据点：170  |  抽样比例：15%  |  抽检数量：26
+随机种子：42（可用于复现同一批样本）
+======================================================================
+
+ ID     行号  数据标签                                          报告值  单位
+───  ─────  ───────────────────────────────────  ────────────  ──────
+164      9  截至 2026-09-30，2026-11-17 发布）。股本           2026.00  
+162      9  行情基准                                      9618.00  
+  7     60  新业务分部经营利润 · 数值                            -446.49  亿元
+  8     61  未分配项目 · 数值                                 -80.75  亿元
+  9     62  核心税前经营利润（扣上市子公司后） · 数值                     -71.18  亿元
+ 23    100  平台及广告服务收入 · 2024（亿元）                       901.11  
+ 24    100  平台及广告服务收入 · 2025（亿元）                      1071.31  
+ 29    101  物流及其他服务收入 · 2025同比                          26.60  %
+ 27    101  物流及其他服务收入 · 2024（亿元）                      1407.01  
+ 36    146  平台监管处罚升级 · 影响                             2026.00  
+ 51    221  京东集团 · 市净率                                   1.04  倍
+ 56    239  折合美元市值 · 数值                                349.70  亿美元
+ 57    240  以港股折算的每 ADS 价格 · 数值                         25.99  
+ 58    241  ADS 实际收盘（2026-12-07） · 数值                   25.91  
+ 60    243  滚动十二月市盈率（GAAP） · 数值                         14.55  倍
+ 63    246  市净率 · 数值                                     1.04  倍
+ 71    263  减：三家上市子公司的净现金（100%） · 金额                  -776.00  亿元
+ 72    264  母公司及非上市部分净现金 · 金额                          440.10  亿元
+109    306  乐观 · 今日现值（每股）                              258.55  
+108    306  乐观 · 2029年末每股价值                            344.13  
+115    307  基准 · 核心税前利润                                235.00  亿元
+130    308  悲观 · 2029年末每股价值                             49.00  
+140    330  稳态增量 ROIC · 取值与理由                           15.00  %
+144    339  悲观 · 退出市盈率（r=8%）                            12.50  倍
+152    341  乐观 · 十年内部收益率（r=10%）                         16.30  %
+168    372  有芒格关于京东的一手原文可读。不模拟其口吻作判断。可用的事实是           2024.00  
+
+↑ 请对上述每个数据点，从以下信源取数，填入 fetched_value：
+  美股：macrotrends.net（主）+ stockanalysis.com（副）
+  港股：aastocks.com（主）+ macrotrends ADR（副）
+  A股： eastmoney.com（主）+ cninfo.com.cn（副）
+
+抽检清单 JSON（填入 fetched_value 后，传给 verdict 命令）：
+
+[
+  {
+    "id": 164,
+    "label": "截至 2026-09-30，2026-11-17 发布）。股本",
+    "reported_value": 2026.0,
+    "unit": "",
+    "line_number": 9,
+    "raw_text": "研究日期：2026-12-08。数据截止：2026-12-08。行情基准：9618.HK 在 2026-12-07 收盘 101.80 港元；JD ADS 在 2026-12-07 收盘 25.91 美元。财务基准：2026 年第三季度业绩",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 162,
+    "label": "行情基准",
+    "reported_value": 9618.0,
+    "unit": "",
+    "line_number": 9,
+    "raw_text": "研究日期：2026-12-08。数据截止：2026-12-08。行情基准：9618.HK 在 2026-12-07 收盘 101.80 港元；JD ADS 在 2026-12-07 收盘 25.91 美元。财务基准：2026 年第三季度业绩",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 7,
+    "label": "新业务分部经营利润 · 数值",
+    "reported_value": -446.49,
+    "unit": "亿元",
+    "line_number": 60,
+    "raw_text": "| 新业务分部经营利润 | -446.49 亿元 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 8,
+    "label": "未分配项目 · 数值",
+    "reported_value": -80.75,
+    "unit": "亿元",
+    "line_number": 61,
+    "raw_text": "| 未分配项目 | -80.75 亿元 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 9,
+    "label": "核心税前经营利润（扣上市子公司后） · 数值",
+    "reported_value": -71.18,
+    "unit": "亿元",
+    "line_number": 62,
+    "raw_text": "| 核心税前经营利润（扣上市子公司后） | -71.18 亿元 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 23,
+    "label": "平台及广告服务收入 · 2024（亿元）",
+    "reported_value": 901.11,
+    "unit": "",
+    "line_number": 100,
+    "raw_text": "| 平台及广告服务收入 | 901.11 | 1,071.31 | 18.9% | 8.18% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 24,
+    "label": "平台及广告服务收入 · 2025（亿元）",
+    "reported_value": 1071.31,
+    "unit": "",
+    "line_number": 100,
+    "raw_text": "| 平台及广告服务收入 | 901.11 | 1,071.31 | 18.9% | 8.18% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 29,
+    "label": "物流及其他服务收入 · 2025同比",
+    "reported_value": 26.6,
+    "unit": "%",
+    "line_number": 101,
+    "raw_text": "| 物流及其他服务收入 | 1,407.01 | 1,781.52 | 26.6% | 13.61% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 27,
+    "label": "物流及其他服务收入 · 2024（亿元）",
+    "reported_value": 1407.01,
+    "unit": "",
+    "line_number": 101,
+    "raw_text": "| 物流及其他服务收入 | 1,407.01 | 1,781.52 | 26.6% | 13.61% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 36,
+    "label": "平台监管处罚升级 · 影响",
+    "reported_value": 2026.0,
+    "unit": "",
+    "line_number": 146,
+    "raw_text": "| 平台监管处罚升级 | 低到中 | 中：2026-04-17 已被市场监管总局罚款约 6.35 亿元（第三方商家蛋糕食品安全资质问题） | 新一轮平台经济专项整治 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 51,
+    "label": "京东集团 · 市净率",
+    "reported_value": 1.04,
+    "unit": "倍",
+    "line_number": 221,
+    "raw_text": "| 京东集团 | 14.55倍（GAAP）/ 9.06倍（Non-GAAP） | 1.04倍 | 港股与 ADS 折算偏差 -0.31% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 56,
+    "label": "折合美元市值 · 数值",
+    "reported_value": 349.7,
+    "unit": "亿美元",
+    "line_number": 239,
+    "raw_text": "| 折合美元市值 | 349.70亿美元 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 57,
+    "label": "以港股折算的每 ADS 价格 · 数值",
+    "reported_value": 25.99,
+    "unit": "",
+    "line_number": 240,
+    "raw_text": "| 以港股折算的每 ADS 价格 | 25.99美元 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 58,
+    "label": "ADS 实际收盘（2026-12-07） · 数值",
+    "reported_value": 25.91,
+    "unit": "",
+    "line_number": 241,
+    "raw_text": "| ADS 实际收盘（2026-12-07） | 25.91美元 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 60,
+    "label": "滚动十二月市盈率（GAAP） · 数值",
+    "reported_value": 14.55,
+    "unit": "倍",
+    "line_number": 243,
+    "raw_text": "| 滚动十二月市盈率（GAAP） | 14.55倍 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 63,
+    "label": "市净率 · 数值",
+    "reported_value": 1.04,
+    "unit": "倍",
+    "line_number": 246,
+    "raw_text": "| 市净率 | 1.04倍 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 71,
+    "label": "减：三家上市子公司的净现金（100%） · 金额",
+    "reported_value": -776.0,
+    "unit": "亿元",
+    "line_number": 263,
+    "raw_text": "| 减：三家上市子公司的净现金（100%） | -776.00亿元 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 72,
+    "label": "母公司及非上市部分净现金 · 金额",
+    "reported_value": 440.1,
+    "unit": "亿元",
+    "line_number": 264,
+    "raw_text": "| 母公司及非上市部分净现金 | 440.10亿元 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 109,
+    "label": "乐观 · 今日现值（每股）",
+    "reported_value": 258.55,
+    "unit": "",
+    "line_number": 306,
+    "raw_text": "| 乐观 | 25% | 600亿元 | -50亿元 | -60亿元 | 490亿元 | 12倍 | +20% | 1,000亿元 | 344.13港元 | 258.55港元 | 66.01美元 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 108,
+    "label": "乐观 · 2029年末每股价值",
+    "reported_value": 344.13,
+    "unit": "",
+    "line_number": 306,
+    "raw_text": "| 乐观 | 25% | 600亿元 | -50亿元 | -60亿元 | 490亿元 | 12倍 | +20% | 1,000亿元 | 344.13港元 | 258.55港元 | 66.01美元 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 115,
+    "label": "基准 · 核心税前利润",
+    "reported_value": 235.0,
+    "unit": "亿元",
+    "line_number": 307,
+    "raw_text": "| 基准 | 50% | 500亿元 | -200亿元 | -65亿元 | 235亿元 | 10倍 | 0 | 370亿元 | 176.68港元 | 132.74港元 | 33.89美元 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 130,
+    "label": "悲观 · 2029年末每股价值",
+    "reported_value": 49.0,
+    "unit": "",
+    "line_number": 308,
+    "raw_text": "| 悲观 | 25% | 400亿元 | -300亿元 | -70亿元 | 30亿元 | 8倍 | -30% | -370亿元 | 49.00港元 | 36.82港元 | 9.40美元 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 140,
+    "label": "稳态增量 ROIC · 取值与理由",
+    "reported_value": 15.0,
+    "unit": "%",
+    "line_number": 330,
+    "raw_text": "| 稳态增量 ROIC | 15%：零售负营运资本推高存量回报，但物流与即时配送是重资产，新增投入回报应明显低于存量 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 144,
+    "label": "悲观 · 退出市盈率（r=8%）",
+    "reported_value": 12.5,
+    "unit": "倍",
+    "line_number": 339,
+    "raw_text": "| 悲观 | 12.5倍 | +0.85% | -1.31% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 152,
+    "label": "乐观 · 十年内部收益率（r=10%）",
+    "reported_value": 16.3,
+    "unit": "%",
+    "line_number": 341,
+    "raw_text": "| 乐观 | 14.4倍 | +19.61% | +16.30% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 168,
+    "label": "有芒格关于京东的一手原文可读。不模拟其口吻作判断。可用的事实是",
+    "reported_value": 2024.0,
+    "unit": "",
+    "line_number": 372,
+    "raw_text": "工作区没有芒格关于京东的一手原文可读。不模拟其口吻作判断。可用的事实是：2024 年 413.59 亿元归母净利润对应 5.64 倍市盈率，这个\"便宜\"的数字来自没有外卖亏损的旧结构——正是芒格式\"反过来想\"要警惕的锚。",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  }
+]

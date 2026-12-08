@@ -1,0 +1,191 @@
+{
+  "units": "人民币百万元，除非另注；子公司现金类为人民币千元换算成百万元（仍用2026-06-30口径，Q3财报未披露子公司明细）",
+  "as_of": "2026-12-08；行情基准2026-12-07收盘；财务基准2026Q3（截至2026-09-30，2026-11-17发布）",
+  "market": {
+    "hk_price_hkd": "101.80",
+    "hk_price_date": "2026-12-07（9618.HK收盘，stock-sdk行情；12-08开盘价=前收101.8）",
+    "ads_price_usd_check": "25.91",
+    "ads_price_date": "2026-12-07（JD ADS收盘，stock-sdk行情；PE15.45/PB1.68）",
+    "shares_outstanding": "2691000000",
+    "shares_date": "2026-09-30流通股，公司2026Q3业绩6-K资产负债表（已发行2,756百万股）；较2026-06-30的2,688百万股略增（期权行权抵消回购）",
+    "ordinary_per_ads": "2",
+    "usd_cny": "6.6657",
+    "hkd_cny": "0.850868",
+    "fx_date": "2026-12-07 frankfurter.dev同一数据源（USD/CNY=6.6657, USD/HKD=7.834, HKD/CNY=0.850868）"
+  },
+  "balance_sheet_20260930_cny_mn": {
+    "cash": "82637",
+    "restricted_cash": "10166",
+    "short_term_investments": "121860",
+    "short_term_debt": "7226",
+    "notes_current": "13422",
+    "notes_noncurrent": "16535",
+    "long_term_debt": "36484",
+    "accounts_payable": "197596",
+    "accounts_payable_20251231": "188379",
+    "jd_shareholders_equity": "224843",
+    "nci_book": "64448"
+  },
+  "investments_cny_mn": {
+    "equity_investees_book": "60022",
+    "noncurrent_securities_book": "37110"
+  },
+  "listed_subsidiaries": {
+    "京东物流2618": {
+      "price_hkd": "8.68",
+      "price_date": "2026-12-08（02618.HK）",
+      "shares_total": "6628721572",
+      "jd_shares_held": "4192271100",
+      "cash": "15760.775",
+      "term_deposits": "1475.403",
+      "fvtpl_current": "3378.765",
+      "fvtpl_noncurrent": "15892.367",
+      "borrowings": "5174.557",
+      "cash_data_date": "2026-06-30（Q3未披露子公司明细）"
+    },
+    "京东健康6618": {
+      "price_hkd": "34.86",
+      "price_date": "2026-12-08（06618.HK）",
+      "shares_total": "3190481011",
+      "jd_shares_held": "2149253732",
+      "cash": "20445.564",
+      "term_deposits": "13726.137",
+      "fvtpl_current": "13244.059",
+      "fvtpl_noncurrent": "20934.755",
+      "borrowings": "0",
+      "cash_data_date": "2026-06-30（Q3未披露子公司明细）"
+    },
+    "京东工业7618": {
+      "price_hkd": "12.45",
+      "price_date": "2026-12-08（07618.HK）",
+      "shares_total": "2714959931",
+      "jd_shares_held": "1944222154",
+      "cash": "6633.368",
+      "term_deposits": "3604.501",
+      "fvtpl_current": "4506.976",
+      "fvtpl_noncurrent": "525.803",
+      "borrowings": "0",
+      "cash_data_date": "2026-06-30（Q3未披露子公司明细）"
+    }
+  },
+  "post_period_cash_items_cny_mn": {
+    "CECONOMY收购对价已付（EUR1335M×EUR/CNY7.2423，权益并入但未单独计价，保守按现金流出全额扣减）": "-9668.5"
+  },
+  "investment_haircut_base": "0.5",
+  "history_cny_mn": {
+    "revenue": {
+      "2021": "951592",
+      "2022": "1046236",
+      "2023": "1084662",
+      "2024": "1158819",
+      "2025": "1309085"
+    },
+    "cogs": {
+      "2021": "822526",
+      "2022": "899163",
+      "2023": "924958",
+      "2024": "974951",
+      "2025": "1099057"
+    },
+    "operating_income": {
+      "2021": "4141",
+      "2022": "19723",
+      "2023": "26025",
+      "2024": "38736",
+      "2025": "2774"
+    },
+    "ni_attr": {
+      "2021": "-3560",
+      "2022": "10380",
+      "2023": "24167",
+      "2024": "41359",
+      "2025": "19631"
+    },
+    "non_gaap_ni": {
+      "2021": "17207",
+      "2022": "28220",
+      "2023": "35200",
+      "2024": "47827",
+      "2025": "27032"
+    },
+    "cfo": {
+      "2021": "42301",
+      "2022": "57819",
+      "2023": "59521",
+      "2024": "58095",
+      "2025": "18991"
+    },
+    "company_fcf": {
+      "2021": "26228",
+      "2022": "35595",
+      "2023": "40651",
+      "2024": "43740",
+      "2025": "6476"
+    }
+  },
+  "ttm_components_cny_mn": {
+    "_note": "[FY2025, 9M2025, 9M2026]，TTM = FY2025 - 9M2025 + 9M2026（2026Q3财报口径）",
+    "revenue": ["1309085", "956801", "971688"],
+    "ni_attr": ["19631", "22344", "18734"],
+    "non_gaap_ni": ["27032", "25948", "24636"],
+    "retail_oi": ["51402", "41613", "43506"],
+    "logistics_oi": ["5269", "3385", "5204"],
+    "new_business_oi": ["-46641", "-31840", "-29848"],
+    "unallocated": ["-7256", "-4535", "-5354"],
+    "nci_income": ["3511", "2025", "3112"]
+  },
+  "ttm_company_fcf_cny_mn": "18803",
+  "core_retail_ex_listed_ttm_cny_mn": "45606",
+  "core_retail_ex_listed_note": "零售TTM经营利润53,295 - 京东健康FY2025归母净利5,375 - 京东工业FY2025净利2,314（估算：子公司口径为IFRS净利，含利息收入，扣除偏多，结果偏保守）",
+  "core_ttm_pre_tax_operating_cny_mn": "-7118",
+  "core_ttm_note": "45,606 + 新业务TTM -44,649 + 未分配TTM -8,075 = -7,118（Q3亏损较Q2进一步收窄）",
+  "tax_rate": "0.20",
+  "hurdle_usd": "0.10",
+  "margin_of_safety": "0.25",
+  "scenarios": {
+    "_note": "三年情景维持2026-10版本假设（对2029年的展望不因单季波动改写）；新增CECONOMY并表作为未计价上行期权，不进基准情景",
+    "bull": {
+      "probability": "0.25",
+      "retail_ex_listed_2029": "60000",
+      "new_business_2029": "-5000",
+      "unallocated_2029": "-6000",
+      "exit_pe": "12",
+      "subsidiary_value_change": "0.20",
+      "investment_haircut": "0.75",
+      "core_cash_2027_2029": ["25000", "35000", "40000"],
+      "net_share_reduction_3y": "0"
+    },
+    "base": {
+      "probability": "0.50",
+      "retail_ex_listed_2029": "50000",
+      "new_business_2029": "-20000",
+      "unallocated_2029": "-6500",
+      "exit_pe": "10",
+      "subsidiary_value_change": "0",
+      "investment_haircut": "0.5",
+      "core_cash_2027_2029": ["5000", "12000", "20000"],
+      "net_share_reduction_3y": "0"
+    },
+    "bear": {
+      "probability": "0.25",
+      "retail_ex_listed_2029": "40000",
+      "new_business_2029": "-30000",
+      "unallocated_2029": "-7000",
+      "exit_pe": "8",
+      "subsidiary_value_change": "-0.30",
+      "investment_haircut": "0.25",
+      "core_cash_2027_2029": ["-20000", "-12000", "-5000"],
+      "net_share_reduction_3y": "0"
+    }
+  },
+  "reverse_pe_grid": ["6", "8", "10", "12"],
+  "reverse_r_grid": ["0.08", "0.10"],
+  "ten_year": {
+    "profit_2036_cny_bn": {
+      "bear": "15",
+      "base": "46",
+      "bull": "75"
+    },
+    "note": "终值年利润 = 核心税后经营利润 + 上市子公司归属京东利润 + 母公司净现金税后利息；均为情景假设，维持2026-10版本"
+  }
+}
