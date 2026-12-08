@@ -44,3 +44,6 @@ site/
 
 # 评测原始运行产物（汇总榜单已写入 evals/LEADERBOARD.md）
 evals/runs/
+
+# 本机 graphify 反馈产物（R2 save-result 落点，无跨机共享价值）
+graphify-out/
