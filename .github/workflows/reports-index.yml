@@ -17,8 +17,9 @@ jobs:
   check-index:
     runs-on: ubuntu-latest
     steps:
-      # 脚本用 git log 推断报告日期；浅克隆只有一条提交会让日期来源退化，
-      # 因此必须取完整历史。
+      # 脚本用 git log 推报告日期（date_source=git），浅克隆只有一条提交
+      # 会让日期退化、与索引不符，因此必须取完整历史。索引也必须用全量
+      # 历史生成，本地浅克隆跑 --check 会误报，CI（全量历史）才是权威。
       - name: 检出完整历史
         uses: actions/checkout@v4
         with:
@@ -30,14 +31,6 @@ jobs:
           python-version: '3.13'
 
       # 脚本仅用标准库，无需 pip install。
-      # 临时诊断：定位 CI 与本地的差异来源
-      - name: 诊断 CI 环境差异
-        run: |
-          echo "python: $(python3 --version)"
-          echo "git log commits: $(git log --oneline | wc -l)"
-          echo "git log head: $(git log -1 --format='%h %ad %ct' --date=short)"
-          python3 tools/_ci_diagnose.py || true
-
       # 索引过期时 --check 返回 1，CI 失败并打印"索引已过期"及过期文件。
       - name: 校验索引是否最新
         run: python3 tools/reports_index.py --check
