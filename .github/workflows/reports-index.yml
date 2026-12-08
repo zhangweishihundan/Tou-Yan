@@ -1,0 +1,35 @@
+name: 研究索引校验
+
+# reports/index.json、reports/README.md、根 README 的索引块由
+# tools/reports_index.py 生成。报告与索引必须同一次提交，否则 CI 拦下。
+# 规则来源：CLAUDE.md:119、reports/_index/README.md:26-27
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check-index:
+    runs-on: ubuntu-latest
+    steps:
+      # 脚本用 git log 推断报告日期；浅克隆只有一条提交会让日期来源退化，
+      # 因此必须取完整历史。
+      - name: 检出完整历史
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 设置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      # 脚本仅用标准库，无需 pip install。
+      # 索引过期时 --check 返回 1，CI 失败并打印"索引已过期"及过期文件。
+      - name: 校验索引是否最新
+        run: python3 tools/reports_index.py --check
