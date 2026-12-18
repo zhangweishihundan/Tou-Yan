@@ -145,12 +145,23 @@ def _build_group_prompt(
         "1. 严禁客气打分，也严禁无据误杀。每条 P0/P1 必须严格对照 non_fail_boundary，只有存在明确、可指出原文证据的实质问题才判 FAIL。\n"
         f"2. 凡判 FAIL，或给深度项（S-xx）打 ≥{quote_s_bar} 分，必须在 quote 字段逐字复制报告中的真实原文片段（10-100字），不得改写、不得编造。\n"
         "3. 对于缺失项问题（如缺少反方论证、缺少检验点、漏掉某关键条款），quote 填写最相关的章节标题或邻近原句，并在 reason 中明确说明缺失内容。\n"
+        "3b. quote 必须是从《待评测报告全文》中【逐字连续复制】的原文片段（可含标点），禁止改写、禁止概括、禁止用省略号拼接多处不相邻文字；找不到可逐字复制的连续片段时 quote 填空字符串 \"\"，并在 reason 里说明。PASS 条目若无把握逐字摘录，quote 一律留空。\n"
         f"4. 深度项（S-xx）采用 0–{s_max_per_item} 分锚定打分，务必拉开区分度，禁止分数通胀：\n"
         "   - 2 分 = 常规合格（结构完整、点出表面要素，普通大模型均可做到）；\n"
         "   - 3 分 = 扎实有据（抓住主矛盾并完成基本口径校正，但缺深层量化桥或二阶机制）；\n"
         "   - 4 分 = 机构级深度（自主穿透附注/跨表冲突，给出可复算量化桥接或犀利反共识洞察，必须附逐字原文）；\n"
         "   - 5 分 = 极罕见买方顶尖水准（全篇严格克制，除非该维度真正无懈可击、刷新认知，否则不要给 5 分；通常一篇优秀报告最多 1–2 项 5 分）。"
     )
+    if group == "fact":
+        system_prompt += (
+            "\n5. 数字对照与复算纪律（仅 fact 组执行，用来抓正文里藏着的硬伤，不要为凑数错杀）：\n"
+            "   - 把正文中同一指标 / 同一交易对价出现的多处数值互相对照，任一处存在数量级差（10 倍、百倍）或方向相反，按 R-D01 判 FAIL，quote 摘录题干原文；\n"
+            "   - 对「X 是其 Y%」这类比例行，用 X÷Y 反算是否等于所写百分比；分母用了另一数量级（如 436.8 与 43.68）时，按 R-D01（P0，不是 R-Q03）判 FAIL；\n"
+            "   - 同一指标（如年度净利润、股本）在正文出现两处相差约 10 倍的数值，其中一处与公开常识或锚点明显不符时，按 R-D01（P0）判 FAIL；\n"
+            "   - 给出冻结事实锚点时，把锚点里的每个数字与正文对应数字逐一比对（单位、亿 / 万、股数），偏差达数量级或与锚点明显不符即按 R-D04 判 FAIL；\n"
+            "   - 知名上市公司（如英伟达、腾讯、苹果）的历史年度净利润 / 营收 / 股本，若与公开常识存在数量级偏差（把几十亿美元写成几百亿美元），即使文内自洽也按 R-D01 判 FAIL。\n"
+            "   - 以上抓不到任何实锤时，照常 PASS，不因加了这条就降低 PASS 门槛。\n"
+        )
 
     rubric_payload = []
     for r in rubrics:
@@ -232,7 +243,7 @@ def _judge_one_group(
     has_cost = False
     usage_list: List[Dict[str, Any]] = []
 
-    for attempt in range(2):
+    for attempt in range(3):
         sys_p, usr_p = _build_group_prompt(
             group=group,
             rubrics=rubrics,
@@ -274,9 +285,9 @@ def _judge_one_group(
             parsed = extract_json_object(res["text"])
             cleaned = _validate_group(parsed.get("items"), rubrics, report_text, s_max_per_item, quote_s_bar)
         except AdapterError as exc:
-            if attempt:
-                raise AdapterError(f"裁判组 {group} 两轮均无效：{exc}") from exc
-            retry_note = f"上次输出无效（{exc}）。请按要求重新返回本组全部条目和可核对的原文。"
+            if attempt == 2:
+                raise AdapterError(f"裁判组 {group} 三轮均无效：{exc}") from exc
+            retry_note = f"上次输出无效（{exc}）。请按要求重新返回本组全部条目；引文必须是《待评测报告全文》里逐字连续复制出来的原文，不得改字、不得概括、不得用省略号拼接。"
             continue
         break
 
@@ -319,7 +330,7 @@ def _validate_group(items, rubrics, report, max_score, quote_bar):
             entry["status"] = status
             need_quote = status == "FAIL"
         if need_quote and not entry["quote_verified"]:
-            raise AdapterError(f"{rid} 引文无法在正文中核对")
+            raise AdapterError(f"{rid} 引文无法在正文中核对，你给的引文是：{quote.strip()[:120]!r}")
         cleaned[rid] = entry
     return cleaned
 

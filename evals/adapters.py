@@ -16,6 +16,7 @@ import json
 import os
 from pathlib import Path
 import re
+import socket
 import subprocess
 import tempfile
 import time
@@ -348,7 +349,12 @@ def _call_openai_http(
     if system_prompt:
         messages.append({"role": "system", "content": system_prompt})
     messages.append({"role": "user", "content": prompt})
-    payload: Dict[str, Any] = {"model": use_model, "messages": messages, "temperature": 0}
+    payload: Dict[str, Any] = {
+        "model": use_model,
+        "messages": messages,
+        "temperature": 0,
+        "max_tokens": int(os.environ.get("EVAL_OPENAI_MAX_TOKENS") or 4096),
+    }
     if expect_json:
         payload["response_format"] = {"type": "json_object"}
 
@@ -368,8 +374,18 @@ def _call_openai_http(
     except urllib.error.HTTPError as exc:
         err_body = exc.read().decode("utf-8", errors="replace")[:400]
         raise AdapterError(f"OpenAI 兼容接口 HTTP {exc.code}：{err_body}") from exc
+    except (TimeoutError, socket.timeout) as exc:
+        raise TimeoutAdapterError(f"OpenAI 兼容接口调用超时（{timeout}s）") from exc
+    except urllib.error.URLError as exc:
+        raise AdapterError(f"OpenAI 兼容接口网络错误：{exc}") from exc
     duration = time.monotonic() - t0
-    content = body["choices"][0]["message"]["content"]
+    choice = body["choices"][0]
+    content = choice["message"].get("content") or ""
+    finish = choice.get("finish_reason")
+    if not content.strip():
+        raise AdapterError(f"OpenAI 兼容接口返回空内容（finish_reason={finish}）")
+    if finish == "length":
+        raise AdapterError("OpenAI 兼容接口输出被截断（finish_reason=length，可调大 EVAL_OPENAI_MAX_TOKENS）")
     return {
         "text": content,
         "duration_s": round(duration, 2),
