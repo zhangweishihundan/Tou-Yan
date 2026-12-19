@@ -1,0 +1,46 @@
+{
+ "currency": "USD",
+ "eps": "10.9187",
+ "order": [
+  "乐观",
+  "中性",
+  "悲观"
+ ],
+ "order_note": "growth / pe 必须按 乐观,中性,悲观 顺序传；顺序错了三档全反",
+ "price": "279.9200",
+ "scenarios": [
+  {
+   "annualized_pct": "6.22",
+   "eps_end": "13.9772",
+   "exit_pe": "24.00",
+   "growth_pct": "8.58",
+   "implied_mcap_yi": "41240.59",
+   "scenario": "乐观",
+   "target_price": "335.45",
+   "upside_pct": "19.84"
+  },
+  {
+   "annualized_pct": "1.73",
+   "eps_end": "12.3815",
+   "exit_pe": "23.80",
+   "growth_pct": "4.28",
+   "implied_mcap_yi": "36227.98",
+   "scenario": "中性",
+   "target_price": "294.68",
+   "upside_pct": "5.27"
+  },
+  {
+   "annualized_pct": "-15.28",
+   "eps_end": "8.9594",
+   "exit_pe": "19.00",
+   "growth_pct": "-6.38",
+   "implied_mcap_yi": "20927.80",
+   "scenario": "悲观",
+   "target_price": "170.23",
+   "upside_pct": "-39.19"
+  }
+ ],
+ "shares_yi": "122.9400",
+ "verdict": "OK",
+ "years": 3
+}

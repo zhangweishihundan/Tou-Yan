@@ -1,0 +1,9 @@
+{
+ "calculated": "3441336480000.00",
+ "currency": "USD",
+ "deviation_pct": "0.0000",
+ "price": "279.9200",
+ "reported": "3441336480000.00",
+ "shares": "12294000000.00",
+ "verdict": "PASS"
+}

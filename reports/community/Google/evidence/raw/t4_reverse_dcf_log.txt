@@ -1,0 +1,60 @@
+== 0. 口径复核 ==
+market cap calc: 3441336.48 | reported 3,441,336.48 -> diff% 0.0000
+normalized NI 235310 - 129584*0.78 = 134234.48 | EPS 10.9187
+FY2025 GAAP EPS 132170/12294 = 10.7508 | static PE = 26.04
+GAAP TTM EPS 19.12 PE 14.64 | normalized PE 25.64
+shares A 5888+B 828+C 5578 = 12294
+TTM equity-gain share of NI: 55.07%
+normalized net margin: 28.49% | FY25 net margin: 32.81%
+
+== 1. reverse DCF @ r=10%, 10y, payout=0 ==
+required terminal equity value = mcap*(1.10)^10 = 8925940.55
+exitPE 悲观 PE 11.25: required 10y-end profit 793416.94 | 10y NI CAGR 19.44% | vs eps0->EPS10 64.54
+exitPE 基准 PE 12.1429: required 10y-end profit 735074.86 | 10y NI CAGR 18.54% | vs eps0->EPS10 59.79
+exitPE 乐观 PE 13.3333: required 10y-end profit 669447.21 | 10y NI CAGR 17.43% | vs eps0->EPS10 54.45
+exitPE 15.0: required 10y-end profit 595062.70 | 10y NI CAGR 16.06% | vs eps0->EPS10 48.40
+exitPE 20.0: required 10y-end profit 446297.03 | 10y NI CAGR 12.77% | vs eps0->EPS10 36.30
+exitPE 24.0: required 10y-end profit 371914.19 | 10y NI CAGR 10.73% | vs eps0->EPS10 30.25
+exitPE 25.64(当前正常化PE): required 10y-end profit 348125.61 | 10y NI CAGR 10.00% | vs eps0->EPS10 28.32
+
+== 2. reverse: EPS needed at 10% return ==
+exitPE 11.25: EPS10 64.54 | 10y EPS CAGR 19.44%
+exitPE 12.1429: EPS10 59.79 | 10y EPS CAGR 18.54%
+exitPE 13.3333: EPS10 54.45 | 10y EPS CAGR 17.43%
+exitPE 15: EPS10 48.40 | 10y EPS CAGR 16.06%
+exitPE 20: EPS10 36.30 | 10y EPS CAGR 12.77%
+exitPE 24: EPS10 30.25 | 10y EPS CAGR 10.73%
+exitPE 25.64: EPS10 28.32 | 10y EPS CAGR 10.00%
+
+== 3. reverse: at growth 15%/18%/20% what 10y IRR ==
+g 15.00% exitPE 15: NI10 543053.3 -> IRR 9.00%
+g 15.00% exitPE 20: NI10 543053.3 -> IRR 12.18%
+g 15.00% exitPE 24: NI10 543053.3 -> IRR 14.24%
+g 18.00% exitPE 15: NI10 702561.2 -> IRR 11.84%
+g 18.00% exitPE 20: NI10 702561.2 -> IRR 15.11%
+g 18.00% exitPE 24: NI10 702561.2 -> IRR 17.22%
+g 20.00% exitPE 15: NI10 831144.5 -> IRR 13.74%
+g 20.00% exitPE 20: NI10 831144.5 -> IRR 17.06%
+g 20.00% exitPE 24: NI10 831144.5 -> IRR 19.21%
+
+== 4. 三情景 % / EV / 3y 回报 ==
+乐观 EPS3 13.9772 PE 24 target 335.45 upside 19.84 % 3y ann 6.22 %
+中性 EPS3 12.3815 PE 23.8 target 294.68 upside 5.27 % 3y ann 1.73 %
+悲观 EPS3 8.9594 PE 19 target 170.23 upside -39.19 % 3y ann -15.28 %
+EV(25/50/25) = 273.76 vs price -2.20 %
+
+== 5. 10y expected IRR (25/50/25) ==
+r=10% expected IRR -3.09 %
+r=8% expected IRR 0.29 %
+r=12% expected IRR -5.52 %
+
+== 6. 安全边际 / 买入价 ==
+assume 7% EPS CAGR to 2036, exitPE 11.25 -> fair value today @10%: 93.16
+assume 7% EPS CAGR to 2036, exitPE 12.1429 -> fair value today @10%: 100.56
+assume 7% EPS CAGR to 2036, exitPE 13.3333 -> fair value today @10%: 110.41
+current price vs fair(7% CAGR, PE 12.14, 10%): 178.37 %
+required margin-of-safety buy price = fair x 0.75: 75.42
+
+== 7. ROIC/回报 ==
+FY25 ROIC 28.73% (SA) vs NOPAT/IC: 129039*0.78 / (677549-114767?) sample = 17.88 % (仅方向，IC 用权益-净现金近似)
+normalised ROE = 134234/((415265+677549)/2) = 24.57 %

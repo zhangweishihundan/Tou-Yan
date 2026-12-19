@@ -1,0 +1,60 @@
+### CMD: python -X utf8 financial_rigor.py cross-validate --field 9M 2026 capex --values {"SEC 10-Q 131953": 131953, "stockanalysis 35674+44924+51355": 131953} --unit USD million
+{
+ "deviation_pct": "0.0000",
+ "field": "9M 2026 capex",
+ "sources": {
+  "SEC 10-Q 131953": "131953.0000",
+  "stockanalysis 35674+44924+51355": "131953.0000"
+ },
+ "spread": "0.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field Q3 2026 net income attributable to common (SEC total 26468 - preferred 298) --values {"SEC 10-Q total NI 26468 - 298 pref div": 26170, "stockanalysis": 26468} --unit USD million
+{
+ "deviation_pct": "1.1259",
+ "field": "Q3 2026 net income attributable to common (SEC total 26468 - preferred 298)",
+ "flag": "OVER_1PCT",
+ "hint": "偏差超 1%，必须标注口径差异（GAAP/Non-GAAP、财年错位、汇率）",
+ "sources": {
+  "SEC 10-Q total NI 26468 - 298 pref div": "26170.0000",
+  "stockanalysis": "26468.0000"
+ },
+ "spread": "298.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "REJECT"
+}
+exit=1
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field Q3 2026 preferred dividends (reconciled) --values {"26468-26170": 298, "6.25% x 19.0B liquidation /4 (=296.9)": 296.9} --unit USD million
+{
+ "deviation_pct": "0.3691",
+ "field": "Q3 2026 preferred dividends (reconciled)",
+ "sources": {
+  "26468-26170": "298.0000",
+  "6.25% x 19.0B liquidation /4 (=296.9)": "296.9000"
+ },
+ "spread": "1.1000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field Q2 2026 net income attributable to common --values {"SEC 10-Q total NI 112193 - 86 pref div": 112107, "stockanalysis": 112107} --unit USD million
+{
+ "deviation_pct": "0.0000",
+ "field": "Q2 2026 net income attributable to common",
+ "sources": {
+  "SEC 10-Q total NI 112193 - 86 pref div": "112107.0000",
+  "stockanalysis": "112107.0000"
+ },
+ "spread": "0.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "PASS"
+}

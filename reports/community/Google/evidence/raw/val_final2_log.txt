@@ -1,0 +1,29 @@
+mcap 3441336.48 eps0 10.9187 PE 25.6368 required_value_10y(@10%) 8925941
+
+== TAM ceiling (tam3 = 2,723.2B) ==
+share_cap 0.20 cap 544.6B 80%cap 435.7B max 3y rev CAGR -2.57%
+share_cap 0.25 cap 680.8B 80%cap 544.6B max 3y rev CAGR 4.95%
+share_cap 0.30 cap 817.0B 80%cap 653.6B max 3y rev CAGR 11.53%
+80% x 920B(3y rev@25%) = 736090
+
+== 3y scenarios ==
+乐观 revCAGR 10.00% rev3 627.0B opM 33.5% EBIT3 210055.53 NI3 171825.42 EPS3 13.9764 EPS CAGR 8.58% exitPE 24.0 target 335.43 upside 19.83% ann 6.22% | rev3/TAM3 23.0% of 30%cap80 95.9% of 25%cap80 115.1%
+中性 revCAGR 9.00% rev3 610.1B opM 30.5% EBIT3 186076.10 NI3 152210.25 EPS3 12.3809 EPS CAGR 4.28% exitPE 23.8 target 294.66 upside 5.27% ann 1.73% | rev3/TAM3 22.4% of 30%cap80 93.3% of 25%cap80 112.0%
+悲观 revCAGR 6.00% rev3 561.1B opM 24.0% EBIT3 134660.46 NI3 110152.26 EPS3 8.9598 EPS CAGR -6.38% exitPE 19.0 target 170.24 upside -39.18% ann -15.28% | rev3/TAM3 20.6% of 30%cap80 85.8% of 25%cap80 103.0%
+EV3 (25/50/25) 273.75 vs price 279.92 upside -2.20%
+
+== 10y paths ==
+悲观 rev10 690.1B NI10 135473.38 EPS10 11.019 EPS10/EPS0 1.01x gT 2.00% terminalPE 11.2500 exitEV 1524076 IRR10 -7.82% IRR+div -7.51% EV/mcap 0.443x breakeven exitPE 65.89
+中性 rev10 887.5B NI10 221417.08 EPS10 18.010 EPS10/EPS0 1.65x gT 3.00% terminalPE 12.1429 exitEV 2688636 IRR10 -2.44% IRR+div -2.12% EV/mcap 0.781x breakeven exitPE 40.31
+乐观 rev10 974.4B NI10 267014.40 EPS10 21.719 EPS10/EPS0 1.99x gT 4.00% terminalPE 13.3333 exitEV 3560192 IRR10 0.34% IRR+div 0.65% EV/mcap 1.035x breakeven exitPE 33.43
+
+== reverse DCF (r=10%, 10y, payout 0) ==
+exitPE 24.0 required NI10 371914 required EPS10 30.25 implied 10y EPS CAGR 10.73%
+exitPE 23.8 required NI10 375040 required EPS10 30.51 implied 10y EPS CAGR 10.82%
+exitPE 19.0 required NI10 469786 required EPS10 38.21 implied 10y EPS CAGR 13.35%
+exitPE 16.0 required NI10 557871 required EPS10 45.38 implied 10y EPS CAGR 15.31%
+exitPE 14.0 required NI10 637567 required EPS10 51.86 implied 10y EPS CAGR 16.86%
+exitPE 13.3333 required NI10 669447 required EPS10 54.45 implied 10y EPS CAGR 17.43%
+exitPE 12.1429 required NI10 735075 required EPS10 59.79 implied 10y EPS CAGR 18.54%
+exitPE 11.25 required NI10 793417 required EPS10 64.54 implied 10y EPS CAGR 19.44%
+reverse: EPS10 need at 12% CAGR: 33.91

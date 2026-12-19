@@ -1,0 +1,265 @@
+### CMD: python -X utf8 financial_rigor.py calc --expr 127282 + (24080 - 21778)
+{
+ "expr": "127282 + (24080 - 21778)",
+ "places": 4,
+ "value": "129584.0000",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr 235310 - 129584*0.78
+{
+ "expr": "235310 - 129584*0.78",
+ "places": 4,
+ "value": "134234.4800",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr (235310 - 129584*0.78)/12294
+{
+ "expr": "(235310 - 129584*0.78)/12294",
+ "places": 4,
+ "value": "10.9187",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr 279.92/((235310 - 129584*0.78)/12294)
+{
+ "expr": "279.92/((235310 - 129584*0.78)/12294)",
+ "places": 4,
+ "value": "25.6368",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr 3441336480000/471098000000
+{
+ "expr": "3441336480000/471098000000",
+ "places": 4,
+ "value": "7.3049",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr (3441336480000+150331000000-265098000000)/471098000000
+{
+ "expr": "(3441336480000+150331000000-265098000000)/471098000000",
+ "places": 4,
+ "value": "7.0613",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr 19.747/3441.33648*100
+{
+ "expr": "19.747/3441.33648*100",
+ "places": 4,
+ "value": "0.5738",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr 73.266/3441.33648*100
+{
+ "expr": "73.266/3441.33648*100",
+ "places": 4,
+ "value": "2.1290",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr 240301/402836*100
+{
+ "expr": "240301/402836*100",
+ "places": 4,
+ "value": "59.6523",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr 129039/402836*100
+{
+ "expr": "129039/402836*100",
+ "places": 4,
+ "value": "32.0326",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr 156976/471098*100
+{
+ "expr": "156976/471098*100",
+ "places": 4,
+ "value": "33.3213",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr (127577-76350)/127577*100
+{
+ "expr": "(127577-76350)/127577*100",
+ "places": 4,
+ "value": "40.1538",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr (119796-73109)/119796*100
+{
+ "expr": "(119796-73109)/119796*100",
+ "places": 4,
+ "value": "38.9721",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr (109896-68468)/109896*100
+{
+ "expr": "(109896-68468)/109896*100",
+ "places": 4,
+ "value": "37.6975",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr (113829-67933)/113829*100
+{
+ "expr": "(113829-67933)/113829*100",
+ "places": 4,
+ "value": "40.3201",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr (127577/102346-1)*100
+{
+ "expr": "(127577/102346-1)*100",
+ "places": 4,
+ "value": "24.6526",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr (30709/15157-1)*100
+{
+ "expr": "(30709/15157-1)*100",
+ "places": 4,
+ "value": "102.6061",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr (119796/96428-1)*100
+{
+ "expr": "(119796/96428-1)*100",
+ "places": 4,
+ "value": "24.2336",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py calc --expr (109896/90234-1)*100
+{
+ "expr": "(109896/90234-1)*100",
+ "places": 4,
+ "value": "21.7900",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field TTM equity securities gains (pre-tax) --values {"SEC 10-Q 9M2026 127282 + FY2025 24080 - 9M2025 21778": 129584, "stockanalysis-derived Q4g/9Mg": 129584} --unit USD million
+{
+ "deviation_pct": "0.0000",
+ "field": "TTM equity securities gains (pre-tax)",
+ "sources": {
+  "SEC 10-Q 9M2026 127282 + FY2025 24080 - 9M2025 21778": "129584.0000",
+  "stockanalysis-derived Q4g/9Mg": "129584.0000"
+ },
+ "spread": "0.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field 9M 2026 OCF --values {"SEC 10-Q": 127149, "stockanalysis 45790+39069+42290": 127149} --unit USD million
+{
+ "deviation_pct": "0.0000",
+ "field": "9M 2026 OCF",
+ "sources": {
+  "SEC 10-Q": "127149.0000",
+  "stockanalysis 45790+39069+42290": "127149.0000"
+ },
+ "spread": "0.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field 9M 2026 capex --values {"SEC 10-Q": 1320, "stockanalysis 35674+44924+51355": 131953} --unit USD million
+{
+ "deviation_pct": "98.9996",
+ "field": "9M 2026 capex",
+ "flag": "OVER_1PCT",
+ "hint": "偏差超 1%，必须标注口径差异（GAAP/Non-GAAP、财年错位、汇率）",
+ "sources": {
+  "SEC 10-Q": "1320.0000",
+  "stockanalysis 35674+44924+51355": "131953.0000"
+ },
+ "spread": "130633.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "REJECT"
+}
+exit=1
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field TTM FCF --values {"SEC press 179551-159804": 19747, "stockanalysis": 19747} --unit USD million
+{
+ "deviation_pct": "0.0000",
+ "field": "TTM FCF",
+ "sources": {
+  "SEC press 179551-159804": "19747.0000",
+  "stockanalysis": "19747.0000"
+ },
+ "spread": "0.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field Q2 2026 net income --values {"SEC 10-Q": 112193, "stockanalysis": 112107} --unit USD million
+{
+ "deviation_pct": "0.0767",
+ "field": "Q2 2026 net income",
+ "sources": {
+  "SEC 10-Q": "112193.0000",
+  "stockanalysis": "112107.0000"
+ },
+ "spread": "86.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field Q3 2026 net income --values {"SEC 8-K": 26170, "stockanalysis": 26468} --unit USD million
+{
+ "deviation_pct": "1.1259",
+ "field": "Q3 2026 net income",
+ "flag": "OVER_1PCT",
+ "hint": "偏差超 1%，必须标注口径差异（GAAP/Non-GAAP、财年错位、汇率）",
+ "sources": {
+  "SEC 8-K": "26170.0000",
+  "stockanalysis": "26468.0000"
+ },
+ "spread": "298.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "REJECT"
+}
+exit=1
+

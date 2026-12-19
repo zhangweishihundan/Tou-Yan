@@ -1,0 +1,2007 @@
+{
+ "deviation_limit": "1.0000%",
+ "exempt": 0,
+ "failed": 0,
+ "insufficient": 0,
+ "passed": 205,
+ "report": "evidence\\谷歌投资研究报告_20261218.md",
+ "rows": [
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "61.000000",
+   "fetched_value2": "61.000000",
+   "id": "P007",
+   "report_value": "61.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "12.000000",
+   "fetched_value2": "12.000000",
+   "id": "P011",
+   "report_value": "12.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "39.840000",
+   "fetched_value2": "39.840000",
+   "id": "P013",
+   "report_value": "39.840000",
+   "source": "raw/calc_summary.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "19.120000",
+   "fetched_value2": "19.120000",
+   "id": "P014",
+   "report_value": "19.120000",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/t4_reverse_dcf_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "29792.000000",
+   "fetched_value2": "29792.000000",
+   "id": "P040",
+   "report_value": "29792.000000",
+   "source": "raw/10k_2025.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "58705.000000",
+   "fetched_value2": "58705.000000",
+   "id": "P046",
+   "report_value": "58705.000000",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/calc_summary.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "127577.000000",
+   "fetched_value2": "127577.000000",
+   "id": "P054",
+   "report_value": "127577.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/q3_2026_press.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "10.600000",
+   "fetched_value2": "10.600000",
+   "id": "P069",
+   "report_value": "10.600000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "75.490000",
+   "fetched_value2": "75.490000",
+   "id": "P068",
+   "report_value": "75.490000",
+   "source": "raw/t4_final_tool_log.txt",
+   "source2": "raw/t4_report_cmd_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "372.000000",
+   "fetched_value2": "372.000000",
+   "id": "P073",
+   "report_value": "372.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "194.000000",
+   "fetched_value2": "194.000000",
+   "id": "P076",
+   "report_value": "194.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "127577.000000",
+   "fetched_value2": "127577.000000",
+   "id": "P078",
+   "report_value": "127577.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/q3_2026_press.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "31.000000",
+   "fetched_value2": "31.000000",
+   "id": "P085",
+   "report_value": "31.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "402836.000000",
+   "fetched_value2": "402836.000000",
+   "id": "P097",
+   "report_value": "402836.000000",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/financial_rigor_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "15.090000",
+   "fetched_value2": "15.090000",
+   "id": "P103",
+   "report_value": "15.090000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/val_final2_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "100118.000000",
+   "fetched_value2": "100118.000000",
+   "id": "P120",
+   "report_value": "100118.000000",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/def14a_2026.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "125299.000000",
+   "fetched_value2": "125299.000000",
+   "id": "P126",
+   "report_value": "125299.000000",
+   "source": "raw/10k_2025.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "91652.000000",
+   "id": "P123",
+   "report_value": "91652.000000",
+   "source": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "164713.000000",
+   "fetched_value2": "164713.000000",
+   "id": "P127",
+   "report_value": "164713.000000",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/financial_rigor_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "72764.000000",
+   "id": "P144",
+   "report_value": "72764.000000",
+   "source": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "21.220000",
+   "id": "P148",
+   "report_value": "21.220000",
+   "source": "独立重算：60010/282836*100 = 21.2172（00_数据包.md:41 收入 282,836；:48 FCF 60,010）",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "26.010000",
+   "id": "P147",
+   "report_value": "26.010000",
+   "source": "raw/t4_reverse_dcf_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "28.490000",
+   "id": "P164",
+   "report_value": "28.490000",
+   "source": "raw/t4_reverse_dcf_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "10.918700",
+   "fetched_value2": "10.918700",
+   "id": "P173",
+   "report_value": "10.918700",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/t4_final_tool_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "235310.000000",
+   "fetched_value2": "235310.000000",
+   "id": "P169",
+   "report_value": "235310.000000",
+   "source": "raw/t4_reverse_dcf_log.txt",
+   "source2": "raw/financial_rigor_log3.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "205.000000",
+   "fetched_value2": "205.000000",
+   "id": "P177",
+   "report_value": "205.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "567.700000",
+   "fetched_value2": "567.700000",
+   "id": "P185",
+   "report_value": "567.700000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "7655.000000",
+   "fetched_value2": "7655.000000",
+   "id": "P191",
+   "report_value": "7655.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/q3_2026_press.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "20.000000",
+   "fetched_value2": "20.000000",
+   "id": "P199",
+   "report_value": "20.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "14.000000",
+   "fetched_value2": "14.000000",
+   "id": "P202",
+   "report_value": "14.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "14.000000",
+   "fetched_value2": "14.000000",
+   "id": "P207",
+   "report_value": "14.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "16.180000",
+   "fetched_value2": "16.180000",
+   "id": "P222",
+   "report_value": "16.180000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "4467.000000",
+   "fetched_value2": "4467.000000",
+   "id": "P224",
+   "report_value": "4467.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/q3_2026_press.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "11121.000000",
+   "fetched_value2": "11121.000000",
+   "id": "P234",
+   "report_value": "11121.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/q3_2026_press.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "567.700000",
+   "fetched_value2": "567.700000",
+   "id": "P236",
+   "report_value": "567.700000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "32.000000",
+   "fetched_value2": "32.000000",
+   "id": "P247",
+   "report_value": "32.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "91.080000",
+   "id": "P246",
+   "report_value": "91.080000",
+   "source": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "36.200000",
+   "id": "P249",
+   "report_value": "36.200000",
+   "source": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "58705.000000",
+   "fetched_value2": "58705.000000",
+   "id": "P259",
+   "report_value": "58705.000000",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/calc_summary.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "23.690000",
+   "fetched_value2": "23.690000",
+   "id": "P261",
+   "report_value": "23.690000",
+   "source": "raw/calc_summary.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "9.560000",
+   "fetched_value2": "9.560000",
+   "id": "P262",
+   "report_value": "9.560000",
+   "source": "raw/financial_rigor_log3.txt",
+   "source2": "raw/calc_summary.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "88.100000",
+   "id": "P264",
+   "report_value": "88.100000",
+   "source": "独立重算：67012/76033*100 = 88.1354（00_数据包.md:45 净利 76,033；:48 FCF 67,012）",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "91.080000",
+   "id": "P266",
+   "report_value": "91.080000",
+   "source": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "205.000000",
+   "fetched_value2": "205.000000",
+   "id": "P273",
+   "report_value": "205.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "195.000000",
+   "fetched_value2": "195.000000",
+   "id": "P272",
+   "report_value": "195.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "9065.000000",
+   "fetched_value2": "9065.000000",
+   "id": "P281",
+   "report_value": "9065.000000",
+   "source": "raw/q3_2026_press.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "40.000000",
+   "fetched_value2": "40.000000",
+   "id": "P297",
+   "report_value": "40.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "35.800000",
+   "fetched_value2": "35.800000",
+   "id": "P318",
+   "report_value": "35.800000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "43.000000",
+   "fetched_value2": "43.000000",
+   "id": "P336",
+   "report_value": "43.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "10.918700",
+   "fetched_value2": "10.918700",
+   "id": "P337",
+   "report_value": "10.918700",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/t4_final_tool_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "9065.000000",
+   "fetched_value2": "9065.000000",
+   "id": "P342",
+   "report_value": "9065.000000",
+   "source": "raw/q3_2026_press.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "0.570000",
+   "fetched_value2": "0.570000",
+   "id": "P343",
+   "report_value": "0.570000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "19.000000",
+   "fetched_value2": "19.000000",
+   "id": "P352",
+   "report_value": "19.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "103.000000",
+   "fetched_value2": "103.000000",
+   "id": "P366",
+   "report_value": "103.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "16.000000",
+   "fetched_value2": "16.000000",
+   "id": "P375",
+   "report_value": "16.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "32.000000",
+   "fetched_value2": "32.000000",
+   "id": "P381",
+   "report_value": "32.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "391.430000",
+   "fetched_value2": "391.430000",
+   "id": "P385",
+   "report_value": "391.430000",
+   "source": "raw/calc_summary.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "12.000000",
+   "fetched_value2": "12.000000",
+   "id": "P405",
+   "report_value": "12.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "25.300000",
+   "fetched_value2": "25.300000",
+   "id": "P410",
+   "report_value": "25.300000",
+   "source": "raw/def14a_2026.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "356934964.000000",
+   "fetched_value2": "356934964.000000",
+   "id": "P419",
+   "report_value": "356934964.000000",
+   "source": "raw/def14a_2026.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "32.000000",
+   "fetched_value2": "32.000000",
+   "id": "P425",
+   "report_value": "32.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "205.000000",
+   "fetched_value2": "205.000000",
+   "id": "P430",
+   "report_value": "205.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "240.000000",
+   "fetched_value2": "240.000000",
+   "id": "P435",
+   "report_value": "240.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "1.700000",
+   "fetched_value2": "1.700000",
+   "id": "P443",
+   "report_value": "1.700000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "5.900000",
+   "fetched_value2": "5.900000",
+   "id": "P448",
+   "report_value": "5.900000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/val_final2_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "29467.000000",
+   "fetched_value2": "29467.000000",
+   "id": "P447",
+   "report_value": "29467.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "27.600000",
+   "fetched_value2": "27.600000",
+   "id": "P469",
+   "report_value": "27.600000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/q3_2026_press.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "1.700000",
+   "fetched_value2": "1.700000",
+   "id": "P474",
+   "report_value": "1.700000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "15.600000",
+   "fetched_value2": "15.600000",
+   "id": "P475",
+   "report_value": "15.600000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "84.000000",
+   "fetched_value2": "84.000000",
+   "id": "P492",
+   "report_value": "84.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "75505.000000",
+   "fetched_value2": "75505.000000",
+   "id": "P490",
+   "report_value": "75505.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "163.710000",
+   "id": "P497",
+   "report_value": "163.710000",
+   "source": "独立重算：62047/379 = 163.7124（10-K 回购 62,047 百万股数 379/口径见 raw/10k_2025.txt）",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "130.500000",
+   "fetched_value2": "130.500000",
+   "id": "P510",
+   "report_value": "130.500000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "0.314400",
+   "fetched_value2": "0.314400",
+   "id": "P526",
+   "report_value": "0.314400",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/t4_final_tool_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "7952.000000",
+   "id": "P522",
+   "report_value": "7952.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "205.000000",
+   "fetched_value2": "205.000000",
+   "id": "P534",
+   "report_value": "205.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "227560.000000",
+   "fetched_value2": "227560.000000",
+   "id": "P539",
+   "report_value": "227560.000000",
+   "source": "raw/def14a_2026.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "10906079.000000",
+   "fetched_value2": "10906079.000000",
+   "id": "P545",
+   "report_value": "10906079.000000",
+   "source": "raw/def14a_2026.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "100.000000",
+   "fetched_value2": "100.000000",
+   "id": "P550",
+   "report_value": "100.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "213903156.000000",
+   "fetched_value2": "213903156.000000",
+   "id": "P548",
+   "report_value": "213903156.000000",
+   "source": "raw/def14a_2026.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "52.700000",
+   "id": "P561",
+   "report_value": "52.700000",
+   "source": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "385.000000",
+   "fetched_value2": "385.000000",
+   "id": "P570",
+   "report_value": "385.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "30.500000",
+   "fetched_value2": "30.500000",
+   "id": "P571",
+   "report_value": "30.500000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/val_final2_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "49.500000",
+   "id": "P575",
+   "report_value": "49.500000",
+   "source": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "567.700000",
+   "fetched_value2": "567.700000",
+   "id": "P579",
+   "report_value": "567.700000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "18.000000",
+   "fetched_value2": "18.000000",
+   "id": "P582",
+   "report_value": "18.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "224532.000000",
+   "fetched_value2": "224532.000000",
+   "id": "P585",
+   "report_value": "224532.000000",
+   "source": "raw/10k_2025.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "73.150000",
+   "id": "P589",
+   "report_value": "73.150000",
+   "source": "raw/financial_rigor_log3.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "40.000000",
+   "fetched_value2": "40.000000",
+   "id": "P596",
+   "report_value": "40.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "24.000000",
+   "fetched_value2": "24.000000",
+   "id": "P607",
+   "report_value": "24.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "16.000000",
+   "fetched_value2": "16.000000",
+   "id": "P601",
+   "report_value": "16.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "123.000000",
+   "fetched_value2": "123.000000",
+   "id": "P614",
+   "report_value": "123.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "1.250000",
+   "fetched_value2": "1.250000",
+   "id": "P610",
+   "report_value": "1.250000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "15.000000",
+   "fetched_value2": "15.000000",
+   "id": "P615",
+   "report_value": "15.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "1.250000",
+   "fetched_value2": "1.250000",
+   "id": "P625",
+   "report_value": "1.250000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "471098.000000",
+   "fetched_value2": "471098.000000",
+   "id": "P624",
+   "report_value": "471098.000000",
+   "source": "raw/financial_rigor_log.txt",
+   "source2": "raw/financial_rigor_log3.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "54.500000",
+   "id": "P635",
+   "report_value": "54.500000",
+   "source": "独立重算：627000/1150141*100 = 54.5151（627.0B 为 471,098×1.1³；1.15T 见 00_数据包.md:42 口径）",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "5.900000",
+   "fetched_value2": "5.900000",
+   "id": "P641",
+   "report_value": "5.900000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/val_final2_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "195.000000",
+   "fetched_value2": "195.000000",
+   "id": "P644",
+   "report_value": "195.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "200.000000",
+   "fetched_value2": "200.000000",
+   "id": "P653",
+   "report_value": "200.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "0.340000",
+   "fetched_value2": "0.340000",
+   "id": "P676",
+   "report_value": "0.340000",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/t4_final_tool_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "16.000000",
+   "fetched_value2": "16.000000",
+   "id": "P678",
+   "report_value": "16.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "828.000000",
+   "fetched_value2": "828.000000",
+   "id": "P683",
+   "report_value": "828.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/def14a_2026.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "55.070000",
+   "fetched_value2": "55.070000",
+   "id": "P694",
+   "report_value": "55.070000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/t4_reverse_dcf_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "14.640000",
+   "fetched_value2": "14.640000",
+   "id": "P691",
+   "report_value": "14.640000",
+   "source": "raw/t4_reverse_dcf_log.txt",
+   "source2": "raw/financial_rigor_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "129584.000000",
+   "fetched_value2": "129584.000000",
+   "id": "P698",
+   "report_value": "129584.000000",
+   "source": "raw/t4_reverse_dcf_log.txt",
+   "source2": "raw/financial_rigor_log3.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "134234.480000",
+   "fetched_value2": "134234.480000",
+   "id": "P706",
+   "report_value": "134234.480000",
+   "source": "raw/t4_reverse_dcf_log.txt",
+   "source2": "raw/financial_rigor_log3.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "471098.000000",
+   "fetched_value2": "471098.000000",
+   "id": "P707",
+   "report_value": "471098.000000",
+   "source": "raw/financial_rigor_log.txt",
+   "source2": "raw/financial_rigor_log3.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "156976.000000",
+   "fetched_value2": "156976.000000",
+   "id": "P710",
+   "report_value": "156976.000000",
+   "source": "raw/financial_rigor_log3.txt",
+   "source2": "raw/calc_summary.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "3441336.000000",
+   "fetched_value2": "3441336.000000",
+   "id": "P725",
+   "report_value": "3441336.000000",
+   "source": "raw/t4_final_tool_log.txt",
+   "source2": "raw/t4_report_cmd_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "168.460000",
+   "id": "P734",
+   "report_value": "168.460000",
+   "source": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "3441336.000000",
+   "fetched_value2": "3441336.000000",
+   "id": "P739",
+   "report_value": "3441336.000000",
+   "source": "raw/t4_final_tool_log.txt",
+   "source2": "raw/t4_report_cmd_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "2.130000",
+   "fetched_value2": "2.130000",
+   "id": "P741",
+   "report_value": "2.130000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "0.314400",
+   "fetched_value2": "0.314400",
+   "id": "P745",
+   "report_value": "0.314400",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/t4_final_tool_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "114767.000000",
+   "fetched_value2": "114767.000000",
+   "id": "P759",
+   "report_value": "114767.000000",
+   "source": "raw/t4_reverse_dcf_log.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "129823.000000",
+   "fetched_value2": "129823.000000",
+   "id": "P763",
+   "report_value": "129823.000000",
+   "source": "raw/financial_rigor_log.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "61.000000",
+   "fetched_value2": "61.000000",
+   "id": "P772",
+   "report_value": "61.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "134234.480000",
+   "fetched_value2": "134234.480000",
+   "id": "P776",
+   "report_value": "134234.480000",
+   "source": "raw/t4_reverse_dcf_log.txt",
+   "source2": "raw/financial_rigor_log3.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "10.027800",
+   "fetched_value2": "10.027800",
+   "id": "P783",
+   "report_value": "10.027800",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "10.534500",
+   "id": "P788",
+   "report_value": "10.534500",
+   "source": "独立重算：158053*(1-0.1806)/12294 = 10.5343（03_管理层与估值.md:20 口径 C；税率 18.06 见 00_数据包.md:79）",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "9.959400",
+   "fetched_value2": "9.959400",
+   "id": "P793",
+   "report_value": "9.959400",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "12.142900",
+   "fetched_value2": "12.142900",
+   "id": "P806",
+   "report_value": "12.142900",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/t4_final_tool_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "54.450000",
+   "fetched_value2": "54.450000",
+   "id": "P812",
+   "report_value": "54.450000",
+   "source": "raw/val_final2_log.txt",
+   "source2": "raw/t4_reverse_dcf_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "24.000000",
+   "fetched_value2": "24.000000",
+   "id": "P822",
+   "report_value": "24.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "0.818000",
+   "fetched_value2": "0.818000",
+   "id": "P852",
+   "report_value": "0.818000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "33.500000",
+   "id": "P873",
+   "report_value": "33.500000",
+   "source": "raw/val_final2_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "24.000000",
+   "fetched_value2": "24.000000",
+   "id": "P878",
+   "report_value": "24.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "627.000000",
+   "fetched_value2": "627.000000",
+   "id": "P883",
+   "report_value": "627.000000",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/def14a_2026.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "610100.000000",
+   "id": "P885",
+   "report_value": "610100.000000",
+   "source": "独立重算：471098*1.09*1.09*1.09 = 610085.5718（00_数据包.md:41 TTM 收入 471,098）",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "6.220000",
+   "fetched_value2": "6.220000",
+   "id": "P903",
+   "report_value": "6.220000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "6.380000",
+   "fetched_value2": "6.380000",
+   "id": "P921",
+   "report_value": "6.380000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "25.000000",
+   "fetched_value2": "25.000000",
+   "id": "P926",
+   "report_value": "25.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "335.450000",
+   "fetched_value2": "335.450000",
+   "id": "P930",
+   "report_value": "335.450000",
+   "source": "raw/t4_report_cmd_log.txt",
+   "source2": "raw/val_final2_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "294.680000",
+   "fetched_value2": "294.680000",
+   "id": "P932",
+   "report_value": "294.680000",
+   "source": "raw/t4_report_cmd_log.txt",
+   "source2": "raw/t4_reverse_dcf_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "19.000000",
+   "fetched_value2": "19.000000",
+   "id": "P938",
+   "report_value": "19.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "11.500000",
+   "fetched_value2": "11.500000",
+   "id": "P946",
+   "report_value": "11.500000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "4.970000",
+   "fetched_value2": "4.970000",
+   "id": "P947",
+   "report_value": "4.970000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "28.730000",
+   "fetched_value2": "28.730000",
+   "id": "P950",
+   "report_value": "28.730000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/q3_2026_press.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "690.100000",
+   "id": "P955",
+   "report_value": "690.100000",
+   "source": "raw/val_final2_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "1524076.000000",
+   "id": "P960",
+   "report_value": "1524076.000000",
+   "source": "raw/val_final2_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "2688636.000000",
+   "id": "P972",
+   "report_value": "2688636.000000",
+   "source": "raw/val_final2_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "5.500000",
+   "fetched_value2": "5.500000",
+   "id": "P965",
+   "report_value": "5.500000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "9.000000",
+   "fetched_value2": "9.000000",
+   "id": "P964",
+   "report_value": "9.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "18.010000",
+   "fetched_value2": "18.010000",
+   "id": "P969",
+   "report_value": "18.010000",
+   "source": "raw/val_final2_log.txt",
+   "source2": "raw/t4_reverse_dcf_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "33.500000",
+   "id": "P978",
+   "report_value": "33.500000",
+   "source": "raw/val_final2_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "1.990000",
+   "fetched_value2": "1.990000",
+   "id": "P982",
+   "report_value": "1.990000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "6.500000",
+   "fetched_value2": "6.500000",
+   "id": "P977",
+   "report_value": "6.500000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "21.719000",
+   "fetched_value2": "21.719000",
+   "id": "P981",
+   "report_value": "21.719000",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/val_final2_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "5.680000",
+   "fetched_value2": "5.680000",
+   "id": "P1001",
+   "report_value": "5.680000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "50.000000",
+   "fetched_value2": "50.000000",
+   "id": "P998",
+   "report_value": "50.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "6.000000",
+   "fetched_value2": "6.000000",
+   "id": "P997",
+   "report_value": "6.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "3.700000",
+   "fetched_value2": "3.700000",
+   "id": "P999",
+   "report_value": "3.700000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/t4_final_tool_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "1188.000000",
+   "fetched_value2": "1188.000000",
+   "id": "P1017",
+   "report_value": "1188.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "0.290000",
+   "fetched_value2": "0.290000",
+   "id": "P1012",
+   "report_value": "0.290000",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/t4_final_tool_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "14.640000",
+   "fetched_value2": "14.640000",
+   "id": "P1045",
+   "report_value": "14.640000",
+   "source": "raw/t4_reverse_dcf_log.txt",
+   "source2": "raw/financial_rigor_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "391.430000",
+   "fetched_value2": "391.430000",
+   "id": "P1048",
+   "report_value": "391.430000",
+   "source": "raw/calc_summary.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "61.000000",
+   "fetched_value2": "61.000000",
+   "id": "P1050",
+   "report_value": "61.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "12.000000",
+   "fetched_value2": "12.000000",
+   "id": "P1060",
+   "report_value": "12.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "4.970000",
+   "fetched_value2": "4.970000",
+   "id": "P1063",
+   "report_value": "4.970000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "219.010000",
+   "id": "P1072",
+   "report_value": "219.010000",
+   "source": "独立重算：273.76*0.8 = 219.0080（273.76 为三情景概率加权目标 0.25×335.45+0.5×294.68+0.25×170.23）",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "13.330000",
+   "fetched_value2": "13.330000",
+   "id": "P1077",
+   "report_value": "13.330000",
+   "source": "raw/t4_final_tool_log.txt",
+   "source2": "raw/t4_report_cmd_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "93.160000",
+   "id": "P1080",
+   "report_value": "93.160000",
+   "source": "raw/t4_reverse_dcf_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "110.410000",
+   "id": "P1082",
+   "report_value": "110.410000",
+   "source": "raw/t4_reverse_dcf_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "18.500000",
+   "fetched_value2": "18.500000",
+   "id": "P1084",
+   "report_value": "18.500000",
+   "source": "raw/val_final2_log.txt",
+   "source2": "raw/t4_reverse_dcf_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "4.490000",
+   "fetched_value2": "4.490000",
+   "id": "P1089",
+   "report_value": "4.490000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "50.000000",
+   "fetched_value2": "50.000000",
+   "id": "P1097",
+   "report_value": "50.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "129584.000000",
+   "fetched_value2": "129584.000000",
+   "id": "P1114",
+   "report_value": "129584.000000",
+   "source": "raw/t4_reverse_dcf_log.txt",
+   "source2": "raw/financial_rigor_log3.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "12.000000",
+   "fetched_value2": "12.000000",
+   "id": "P1121",
+   "report_value": "12.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "110.000000",
+   "fetched_value2": "110.000000",
+   "id": "P1135",
+   "report_value": "110.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "2.200000",
+   "fetched_value2": "2.200000",
+   "id": "P1129",
+   "report_value": "2.200000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "219.010000",
+   "id": "P1132",
+   "report_value": "219.010000",
+   "source": "独立重算：273.76*0.8 = 219.0080（同上）",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "2.200000",
+   "fetched_value2": "2.200000",
+   "id": "P1142",
+   "report_value": "2.200000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "110.000000",
+   "fetched_value2": "110.000000",
+   "id": "P1161",
+   "report_value": "110.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "4.190000",
+   "fetched_value2": "4.190000",
+   "id": "P1168",
+   "report_value": "4.190000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "55.000000",
+   "fetched_value2": "55.000000",
+   "id": "P1166",
+   "report_value": "55.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "567.700000",
+   "fetched_value2": "567.700000",
+   "id": "P1172",
+   "report_value": "567.700000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "7.820000",
+   "fetched_value2": "7.820000",
+   "id": "P1193",
+   "report_value": "7.820000",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/def14a_2026.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "128169.000000",
+   "fetched_value2": "128169.000000",
+   "id": "P1199",
+   "report_value": "128169.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "128169.000000",
+   "fetched_value2": "128169.000000",
+   "id": "P1202",
+   "report_value": "128169.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "00_数据包.md",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "131953.000000",
+   "fetched_value2": "131953.000000",
+   "id": "P1223",
+   "report_value": "131953.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/q3_2026_press.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "0.573800",
+   "fetched_value2": "0.573800",
+   "id": "P1239",
+   "report_value": "0.573800",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "920113.000000",
+   "id": "P1260",
+   "report_value": "920113.000000",
+   "source": "独立重算：471098*1.25*1.25*1.25 = 920113.2813（00_数据包.md:41 TTM 收入 471,098）",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "402836.000000",
+   "fetched_value2": "402836.000000",
+   "id": "P1258",
+   "report_value": "402836.000000",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/financial_rigor_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "39157.000000",
+   "fetched_value2": "39157.000000",
+   "id": "P1254",
+   "report_value": "39157.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/q3_2026_press.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "279.920000",
+   "fetched_value2": "279.920000",
+   "id": "P1262",
+   "report_value": "279.920000",
+   "source": "raw/t4_final_tool_log.txt",
+   "source2": "raw/t4_report_cmd_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "10.918700",
+   "fetched_value2": "10.918700",
+   "id": "P1263",
+   "report_value": "10.918700",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/t4_final_tool_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "5.270000",
+   "fetched_value2": "5.270000",
+   "id": "P1275",
+   "report_value": "5.270000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "205.000000",
+   "fetched_value2": "205.000000",
+   "id": "P1283",
+   "report_value": "205.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "4.970000",
+   "fetched_value2": "4.970000",
+   "id": "P1281",
+   "report_value": "4.970000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "1.050000",
+   "fetched_value2": "1.050000",
+   "id": "P1282",
+   "report_value": "1.050000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "11.500000",
+   "fetched_value2": "11.500000",
+   "id": "P1284",
+   "report_value": "11.500000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "20.000000",
+   "fetched_value2": "20.000000",
+   "id": "P1288",
+   "report_value": "20.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "11.250000",
+   "fetched_value2": "11.250000",
+   "id": "P1289",
+   "report_value": "11.250000",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/t4_final_tool_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "20.000000",
+   "fetched_value2": "20.000000",
+   "id": "P1294",
+   "report_value": "20.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "7.821900",
+   "fetched_value2": "7.821900",
+   "id": "P1300",
+   "report_value": "7.821900",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/def14a_2026.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "13.333300",
+   "fetched_value2": "13.333300",
+   "id": "P1311",
+   "report_value": "13.333300",
+   "source": "raw/t4_final_tool_log.txt",
+   "source2": "raw/t4_report_cmd_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "20.000000",
+   "fetched_value2": "20.000000",
+   "id": "P1315",
+   "report_value": "20.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "7.821900",
+   "fetched_value2": "7.821900",
+   "id": "P1324",
+   "report_value": "7.821900",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/def14a_2026.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "4.859400",
+   "fetched_value2": "4.859400",
+   "id": "P1329",
+   "report_value": "4.859400",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "5.520000",
+   "fetched_value2": "5.520000",
+   "id": "P1336",
+   "report_value": "5.520000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "2.438000",
+   "fetched_value2": "2.438000",
+   "id": "P1342",
+   "report_value": "2.438000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "20.000000",
+   "fetched_value2": "20.000000",
+   "id": "P1337",
+   "report_value": "20.000000",
+   "source": "raw/10q_q3_2026.txt",
+   "source2": "raw/10k_2025.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "0.340100",
+   "fetched_value2": "0.340100",
+   "id": "P1343",
+   "report_value": "0.340100",
+   "source": "raw/10k_2025.txt",
+   "source2": "raw/t4_final_tool_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "13.333300",
+   "fetched_value2": "13.333300",
+   "id": "P1347",
+   "report_value": "13.333300",
+   "source": "raw/t4_final_tool_log.txt",
+   "source2": "raw/t4_report_cmd_log.txt",
+   "status": "PASS"
+  },
+  {
+   "deviation_pct": "0.0000",
+   "fetched_value": "11.666700",
+   "fetched_value2": "11.666700",
+   "id": "P1348",
+   "report_value": "11.666700",
+   "source": "raw/t4_final_tool_log.txt",
+   "source2": "raw/t4_report_cmd_log.txt",
+   "status": "PASS"
+  }
+ ],
+ "sampled": 205,
+ "seed": "20261218",
+ "verdict": "PASS"
+}

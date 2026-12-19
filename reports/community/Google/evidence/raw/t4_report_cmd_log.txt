@@ -1,0 +1,373 @@
+### CMD: python -X utf8 <tools>\skills\berkshire-investment-research\tools\financial_rigor.py three-scenario --price 279.92 --eps 10.9187 --shares 122.94 --growth=8.58%,4.28%,-6.38% --pe=24,23.8,19 --years 3 --currency USD
+{
+ "currency": "USD",
+ "eps": "10.9187",
+ "order": [
+  "乐观",
+  "中性",
+  "悲观"
+ ],
+ "order_note": "growth / pe 必须按 乐观,中性,悲观 顺序传；顺序错了三档全反",
+ "price": "279.9200",
+ "scenarios": [
+  {
+   "annualized_pct": "6.22",
+   "eps_end": "13.9772",
+   "exit_pe": "24.00",
+   "growth_pct": "8.58",
+   "implied_mcap_yi": "41240.59",
+   "scenario": "乐观",
+   "target_price": "335.45",
+   "upside_pct": "19.84"
+  },
+  {
+   "annualized_pct": "1.73",
+   "eps_end": "12.3815",
+   "exit_pe": "23.80",
+   "growth_pct": "4.28",
+   "implied_mcap_yi": "36227.98",
+   "scenario": "中性",
+   "target_price": "294.68",
+   "upside_pct": "5.27"
+  },
+  {
+   "annualized_pct": "-15.28",
+   "eps_end": "8.9594",
+   "exit_pe": "19.00",
+   "growth_pct": "-6.38",
+   "implied_mcap_yi": "20927.80",
+   "scenario": "悲观",
+   "target_price": "170.23",
+   "upside_pct": "-39.19"
+  }
+ ],
+ "shares_yi": "122.9400",
+ "verdict": "OK",
+ "years": 3
+}
+exit=0
+
+### CMD: python -X utf8 <tools>\skills\berkshire-investment-research\tools\terminal_value.py audit --currency USD --r 10% --roic 20% --g=2%,3%,4% --rf 4.97% --beta 1.05 --discrete-risks 反垄断救济:情景|中|DOJ 搜索案 2027-01 口头辩论,AI资本开支回报不及预期:情景|中高|FY2026 capex 指引 195-205B,搜索变现被AI侵蚀:情景|中|AI Overviews 广告位减少,AI消费入口替代:情景|中|ChatGPT/Gemini 入口之争,AI监管黑天鹅:未建模|低|欧盟/日本跟进
+{
+ "checks": {
+  "C1": {
+   "band": [
+    "0.0900",
+    "0.1150"
+   ],
+   "currency": "USD",
+   "g_max": "0.0400",
+   "ok": true,
+   "problems": [],
+   "r": "0.1000",
+   "rule": "C1 币种与 r 区间",
+   "same_currency_r_and_g": true
+  },
+  "C2": {
+   "min_width_required": "5.00",
+   "ok": true,
+   "problems": [],
+   "rule": "C2 每档 r-g ≥ 5pp",
+   "tiers": [
+    {
+     "g": "2.00",
+     "ok": true,
+     "width": "8.00"
+    },
+    {
+     "g": "3.00",
+     "ok": true,
+     "width": "7.00"
+    },
+    {
+     "g": "4.00",
+     "ok": true,
+     "width": "6.00"
+    }
+   ],
+   "upside_only": false
+  },
+  "C3": {
+   "beta": "1.0500",
+   "note": "未建模风险必须写进报告的「限制」一节",
+   "ok": true,
+   "problems": [],
+   "rf": "0.0497",
+   "risks": [
+    {
+     "name": "反垄断救济",
+     "placement": "情景",
+     "prob": "中"
+    },
+    {
+     "name": "AI资本开支回报不及预期",
+     "placement": "情景",
+     "prob": "中高"
+    },
+    {
+     "name": "搜索变现被AI侵蚀",
+     "placement": "情景",
+     "prob": "中"
+    },
+    {
+     "name": "AI消费入口替代",
+     "placement": "情景",
+     "prob": "中"
+    },
+    {
+     "name": "AI监管黑天鹅",
+     "placement": "未建模",
+     "prob": "低"
+    }
+   ],
+   "rule": "C3 离散风险出 r/β",
+   "unmodeled": [
+    "AI监管黑天鹅"
+   ]
+  }
+ },
+ "currency": "USD",
+ "g": [
+  "0.0200",
+  "0.0300",
+  "0.0400"
+ ],
+ "problems": [],
+ "r": "0.1000",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 <tools>\skills\berkshire-investment-research\tools\terminal_value.py pe --roic 20% --g 2% --r 10%
+{
+ "earnings_yield_pct": "8.8889",
+ "formula": "(1 - g/ROIC) / (r - g)",
+ "g": "0.0200",
+ "pe": "11.2500",
+ "r": "0.1000",
+ "roic": "0.2000",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 <tools>\skills\berkshire-investment-research\tools\terminal_value.py pe --roic 20% --g 3% --r 10%
+{
+ "earnings_yield_pct": "8.2353",
+ "formula": "(1 - g/ROIC) / (r - g)",
+ "g": "0.0300",
+ "pe": "12.1429",
+ "r": "0.1000",
+ "roic": "0.2000",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 <tools>\skills\berkshire-investment-research\tools\terminal_value.py pe --roic 20% --g 4% --r 10%
+{
+ "earnings_yield_pct": "7.5000",
+ "formula": "(1 - g/ROIC) / (r - g)",
+ "g": "0.0400",
+ "pe": "13.3333",
+ "r": "0.1000",
+ "roic": "0.2000",
+ "verdict": "OK"
+}
+exit=0
+
+### CMD: python -X utf8 <tools>\skills\berkshire-investment-research\tools\terminal_value.py irr --profit 135473.38 --mcap 3441336.48 --pe 11.25 --years 10 --payout 0%
+{
+ "exit_pe": "11.2500",
+ "irr_pct": "-7.8219",
+ "mcap": "3441336.48",
+ "model": "mcap*(1+irr)^n = profit*pe + mcap*payout*n",
+ "multiple": "0.4429",
+ "payout": "0.0000",
+ "profit": "135473.38",
+ "terminal_mcap": "1524075.53",
+ "verdict": "OK",
+ "years": 10
+}
+exit=0
+
+### CMD: python -X utf8 <tools>\skills\berkshire-investment-research\tools\terminal_value.py irr --profit 221417.08 --mcap 3441336.48 --pe 12.1429 --years 10 --payout 0%
+{
+ "exit_pe": "12.1429",
+ "irr_pct": "-2.4380",
+ "mcap": "3441336.48",
+ "model": "mcap*(1+irr)^n = profit*pe + mcap*payout*n",
+ "multiple": "0.7813",
+ "payout": "0.0000",
+ "profit": "221417.08",
+ "terminal_mcap": "2688645.46",
+ "verdict": "OK",
+ "years": 10
+}
+exit=0
+
+### CMD: python -X utf8 <tools>\skills\berkshire-investment-research\tools\terminal_value.py irr --profit 267014.40 --mcap 3441336.48 --pe 13.3333 --years 10 --payout 0%
+{
+ "exit_pe": "13.3333",
+ "irr_pct": "0.3401",
+ "mcap": "3441336.48",
+ "model": "mcap*(1+irr)^n = profit*pe + mcap*payout*n",
+ "multiple": "1.0345",
+ "payout": "0.0000",
+ "profit": "267014.40",
+ "terminal_mcap": "3560183.10",
+ "verdict": "OK",
+ "years": 10
+}
+exit=0
+
+### CMD: python -X utf8 <tools>\skills\berkshire-investment-research\tools\terminal_value.py flip --roic 20% --r 10% --delta 2% --currency USD --rf 4.97% --beta 1.05 --g=2%,3%,4% --p=11.25,12.1429,13.3333 --irr10=-7.8219%,-2.4380%,0.3401% --years 10 --payout 0% --discrete-risks 反垄断救济:情景|中|DOJ 搜索案 2027-01 口头辩论,AI资本开支回报不及预期:情景|中高|FY2026 capex 指引 195-205B,搜索变现被AI侵蚀:情景|中|AI Overviews 广告位减少,AI消费入口替代:情景|中|ChatGPT/Gemini 入口之争,AI监管黑天鹅:未建模|低|欧盟/日本跟进
+{
+ "audit": "PASS",
+ "currency": "USD",
+ "delta": "0.0200",
+ "flipped": false,
+ "payout": "0.0000",
+ "pe_held_fixed": false,
+ "r": "0.1000",
+ "roic": "0.2000",
+ "tiers": [
+  {
+   "flipped": false,
+   "g": "0.0200",
+   "irr10_base": "-7.8219",
+   "observations": {
+    "r": {
+     "exit_pe": "11.2500",
+     "irr10": "-7.8219",
+     "r": "0.1000",
+     "verdict": "FAIL"
+    },
+    "r+delta": {
+     "exit_pe": "9.0000",
+     "irr10": "-9.8560",
+     "r": "0.1200",
+     "verdict": "FAIL"
+    },
+    "r-delta": {
+     "exit_pe": "15.0000",
+     "irr10": "-5.1316",
+     "r": "0.0800",
+     "verdict": "FAIL"
+    }
+   },
+   "pe_base": "11.2500",
+   "tier": "悲",
+   "verdict_at_r": "FAIL"
+  },
+  {
+   "flipped": false,
+   "g": "0.0300",
+   "irr10_base": "-2.4380",
+   "observations": {
+    "r": {
+     "exit_pe": "12.1429",
+     "irr10": "-2.4380",
+     "r": "0.1000",
+     "verdict": "FAIL"
+    },
+    "r+delta": {
+     "exit_pe": "9.4444",
+     "irr10": "-4.8594",
+     "r": "0.1200",
+     "verdict": "FAIL"
+    },
+    "r-delta": {
+     "exit_pe": "17.0000",
+     "irr10": "0.9005",
+     "r": "0.0800",
+     "verdict": "FAIL"
+    }
+   },
+   "pe_base": "12.1429",
+   "tier": "基",
+   "verdict_at_r": "FAIL"
+  },
+  {
+   "flipped": false,
+   "g": "0.0400",
+   "irr10_base": "0.3401",
+   "observations": {
+    "r": {
+     "exit_pe": "13.3333",
+     "irr10": "0.3401",
+     "r": "0.1000",
+     "verdict": "FAIL"
+    },
+    "r+delta": {
+     "exit_pe": "10.0000",
+     "irr10": "-2.5054",
+     "r": "0.1200",
+     "verdict": "FAIL"
+    },
+    "r-delta": {
+     "exit_pe": "20.0000",
+     "irr10": "4.4922",
+     "r": "0.0800",
+     "verdict": "FAIL"
+    }
+   },
+   "pe_base": "13.3333",
+   "tier": "乐",
+   "verdict_at_r": "FAIL"
+  }
+ ],
+ "verdict": "STABLE",
+ "years": 10
+}
+exit=0
+
+### CMD: python -X utf8 <tools>\skills\berkshire-investment-research\tools\terminal_value.py check --config {"Alphabet": {"roic": "20%", "g": ["2%", "3%", "4%"], "p": ["11.25", "12.1429", "13.3333"], "irr10": ["-7.8219%", "-2.4380%", "0.3401%"], "k": "0"}} --r 10% --rf 4.97% --currency USD
+{
+ "bump": "0.0050",
+ "cells": [
+  {
+   "exit_pe": "11.2500",
+   "g": "0.0200",
+   "name": "Alphabet",
+   "p": "0.1125",
+   "pe_at_g_plus_50bp": "11.6667",
+   "pe_change_pct": "3.70",
+   "spread": "0.0800",
+   "spread_narrow": false,
+   "tier": "悲观"
+  },
+  {
+   "exit_pe": "12.1429",
+   "g": "0.0300",
+   "name": "Alphabet",
+   "p": "0.1214",
+   "pe_at_g_plus_50bp": "12.6923",
+   "pe_change_pct": "4.52",
+   "spread": "0.0700",
+   "spread_narrow": false,
+   "tier": "基准"
+  },
+  {
+   "exit_pe": "13.3333",
+   "g": "0.0400",
+   "name": "Alphabet",
+   "p": "0.1333",
+   "pe_at_g_plus_50bp": "14.0909",
+   "pe_change_pct": "5.68",
+   "spread": "0.0600",
+   "spread_narrow": false,
+   "tier": "乐观"
+  }
+ ],
+ "cells_flagged": 0,
+ "cells_total": 3,
+ "check": "denominator_width",
+ "currency": "USD",
+ "g_shift": "0.0000",
+ "min_width_required": "5.00",
+ "r": "0.1000",
+ "rf": "0.0497",
+ "verdict": "OK",
+ "why": "分母越窄，永续增速动一点点估值就翻天；pe_change_pct 就是这句话的数",
+ "years": 10
+}
+exit=0

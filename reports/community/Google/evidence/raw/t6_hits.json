@@ -1,0 +1,2837 @@
+[
+ {
+  "id": "P007",
+  "v": "61",
+  "u": "",
+  "line": 6,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P011",
+  "v": "12",
+  "u": "",
+  "line": 16,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P013",
+  "v": "39.84",
+  "u": "%",
+  "line": 21,
+  "hits": [
+   "00_数据包.md",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P014",
+  "v": "19.12",
+  "u": "",
+  "line": 21,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P040",
+  "v": "29792",
+  "u": "",
+  "line": 59,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt"
+  ]
+ },
+ {
+  "id": "P046",
+  "v": "58705",
+  "u": "",
+  "line": 62,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P054",
+  "v": "127577",
+  "u": "",
+  "line": 67,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P069",
+  "v": "10.6",
+  "u": "%",
+  "line": 75,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt"
+  ]
+ },
+ {
+  "id": "P068",
+  "v": "75.49",
+  "u": "%",
+  "line": 75,
+  "hits": [
+   "00_数据包.md",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt"
+  ]
+ },
+ {
+  "id": "P073",
+  "v": "372",
+  "u": "",
+  "line": 77,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt"
+  ]
+ },
+ {
+  "id": "P076",
+  "v": "194",
+  "u": "",
+  "line": 78,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt"
+  ]
+ },
+ {
+  "id": "P078",
+  "v": "127577",
+  "u": "",
+  "line": 79,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P085",
+  "v": "31.0",
+  "u": "%",
+  "line": 81,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P097",
+  "v": "402836",
+  "u": "",
+  "line": 88,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P103",
+  "v": "15.09",
+  "u": "%",
+  "line": 89,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P120",
+  "v": "100118",
+  "u": "",
+  "line": 92,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt"
+  ]
+ },
+ {
+  "id": "P126",
+  "v": "125299",
+  "u": "",
+  "line": 93,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt"
+  ]
+ },
+ {
+  "id": "P123",
+  "v": "91652",
+  "u": "",
+  "line": 93,
+  "hits": [
+   "00_数据包.md"
+  ]
+ },
+ {
+  "id": "P127",
+  "v": "164713",
+  "u": "",
+  "line": 93,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/financial_rigor_log.txt"
+  ]
+ },
+ {
+  "id": "P144",
+  "v": "72764",
+  "u": "",
+  "line": 96,
+  "hits": [
+   "00_数据包.md"
+  ]
+ },
+ {
+  "id": "P148",
+  "v": "21.22",
+  "u": "%",
+  "line": 97,
+  "hits": []
+ },
+ {
+  "id": "P147",
+  "v": "26.01",
+  "u": "%",
+  "line": 97,
+  "hits": [
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P164",
+  "v": "28.49",
+  "u": "%",
+  "line": 102,
+  "hits": [
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P173",
+  "v": "10.9187",
+  "u": "",
+  "line": 104,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P169",
+  "v": "235310",
+  "u": "",
+  "line": 104,
+  "hits": [
+   "00_数据包.md",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P177",
+  "v": "205",
+  "u": "B",
+  "line": 106,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/financial_rigor_log.txt"
+  ]
+ },
+ {
+  "id": "P185",
+  "v": "567.7",
+  "u": "B",
+  "line": 116,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt"
+  ]
+ },
+ {
+  "id": "P191",
+  "v": "7655",
+  "u": "",
+  "line": 118,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/q3_2026_press.txt"
+  ]
+ },
+ {
+  "id": "P199",
+  "v": "20.0",
+  "u": "%",
+  "line": 121,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P202",
+  "v": "14",
+  "u": "%",
+  "line": 121,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P207",
+  "v": "14",
+  "u": "%",
+  "line": 127,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P222",
+  "v": "16.18",
+  "u": "%",
+  "line": 134,
+  "hits": [
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt"
+  ]
+ },
+ {
+  "id": "P224",
+  "v": "4467",
+  "u": "",
+  "line": 134,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/q3_2026_press.txt"
+  ]
+ },
+ {
+  "id": "P234",
+  "v": "11121",
+  "u": "",
+  "line": 141,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/q3_2026_press.txt"
+  ]
+ },
+ {
+  "id": "P236",
+  "v": "567.7",
+  "u": "B",
+  "line": 141,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt"
+  ]
+ },
+ {
+  "id": "P247",
+  "v": "32",
+  "u": "B",
+  "line": 157,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P246",
+  "v": "91.08",
+  "u": "%",
+  "line": 157,
+  "hits": [
+   "00_数据包.md"
+  ]
+ },
+ {
+  "id": "P249",
+  "v": "36.2",
+  "u": "%",
+  "line": 158,
+  "hits": [
+   "00_数据包.md"
+  ]
+ },
+ {
+  "id": "P259",
+  "v": "58705",
+  "u": "",
+  "line": 168,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P261",
+  "v": "23.69",
+  "u": "%",
+  "line": 168,
+  "hits": [
+   "00_数据包.md",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P262",
+  "v": "9.56",
+  "u": "%",
+  "line": 169,
+  "hits": [
+   "00_数据包.md",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P264",
+  "v": "88.1",
+  "u": "%",
+  "line": 169,
+  "hits": []
+ },
+ {
+  "id": "P266",
+  "v": "91.08",
+  "u": "%",
+  "line": 170,
+  "hits": [
+   "00_数据包.md"
+  ]
+ },
+ {
+  "id": "P273",
+  "v": "205",
+  "u": "B",
+  "line": 189,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/financial_rigor_log.txt"
+  ]
+ },
+ {
+  "id": "P272",
+  "v": "195",
+  "u": "",
+  "line": 189,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt"
+  ]
+ },
+ {
+  "id": "P281",
+  "v": "9065",
+  "u": "",
+  "line": 201,
+  "hits": [
+   "00_数据包.md",
+   "raw/q3_2026_press.txt"
+  ]
+ },
+ {
+  "id": "P297",
+  "v": "40",
+  "u": "%",
+  "line": 208,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P318",
+  "v": "35.8",
+  "u": "B",
+  "line": 213,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt"
+  ]
+ },
+ {
+  "id": "P336",
+  "v": "43",
+  "u": "%",
+  "line": 220,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P337",
+  "v": "10.9187",
+  "u": "",
+  "line": 220,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P342",
+  "v": "9065",
+  "u": "",
+  "line": 224,
+  "hits": [
+   "00_数据包.md",
+   "raw/q3_2026_press.txt"
+  ]
+ },
+ {
+  "id": "P343",
+  "v": "0.57",
+  "u": "%",
+  "line": 224,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/val_final2_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P352",
+  "v": "19",
+  "u": "%",
+  "line": 226,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P366",
+  "v": "103",
+  "u": "%",
+  "line": 238,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/val_final2_log.txt"
+  ]
+ },
+ {
+  "id": "P375",
+  "v": "16",
+  "u": "%",
+  "line": 250,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P381",
+  "v": "32",
+  "u": "B",
+  "line": 258,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P385",
+  "v": "391.43",
+  "u": "",
+  "line": 266,
+  "hits": [
+   "00_数据包.md",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P405",
+  "v": "12.0",
+  "u": "%",
+  "line": 278,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P410",
+  "v": "25.3",
+  "u": "%",
+  "line": 292,
+  "hits": [
+   "00_数据包.md",
+   "raw/def14a_2026.txt"
+  ]
+ },
+ {
+  "id": "P419",
+  "v": "356934964",
+  "u": "",
+  "line": 298,
+  "hits": [
+   "00_数据包.md",
+   "raw/def14a_2026.txt"
+  ]
+ },
+ {
+  "id": "P425",
+  "v": "32",
+  "u": "B",
+  "line": 306,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P430",
+  "v": "205",
+  "u": "B",
+  "line": 307,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/financial_rigor_log.txt"
+  ]
+ },
+ {
+  "id": "P435",
+  "v": "240",
+  "u": "M",
+  "line": 308,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt"
+  ]
+ },
+ {
+  "id": "P443",
+  "v": "1.70",
+  "u": "%",
+  "line": 309,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log3.txt"
+  ]
+ },
+ {
+  "id": "P448",
+  "v": "5.9",
+  "u": "B",
+  "line": 310,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/val_final2_log.txt"
+  ]
+ },
+ {
+  "id": "P447",
+  "v": "29467",
+  "u": "",
+  "line": 310,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt"
+  ]
+ },
+ {
+  "id": "P469",
+  "v": "27.6",
+  "u": "B",
+  "line": 311,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/q3_2026_press.txt"
+  ]
+ },
+ {
+  "id": "P474",
+  "v": "1.7",
+  "u": "%",
+  "line": 311,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log3.txt"
+  ]
+ },
+ {
+  "id": "P475",
+  "v": "15.6",
+  "u": "B",
+  "line": 312,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/q3_2026_press.txt"
+  ]
+ },
+ {
+  "id": "P492",
+  "v": "84.0",
+  "u": "%",
+  "line": 318,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P490",
+  "v": "75505",
+  "u": "",
+  "line": 318,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt"
+  ]
+ },
+ {
+  "id": "P497",
+  "v": "163.71",
+  "u": "",
+  "line": 320,
+  "hits": []
+ },
+ {
+  "id": "P510",
+  "v": "130.5",
+  "u": "B",
+  "line": 321,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt"
+  ]
+ },
+ {
+  "id": "P526",
+  "v": "0.3144",
+  "u": "%",
+  "line": 322,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P522",
+  "v": "7952",
+  "u": "",
+  "line": 322,
+  "hits": [
+   "raw/10q_q3_2026.txt"
+  ]
+ },
+ {
+  "id": "P534",
+  "v": "205",
+  "u": "B",
+  "line": 323,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/financial_rigor_log.txt"
+  ]
+ },
+ {
+  "id": "P539",
+  "v": "227560",
+  "u": "",
+  "line": 327,
+  "hits": [
+   "00_数据包.md",
+   "raw/def14a_2026.txt"
+  ]
+ },
+ {
+  "id": "P545",
+  "v": "10906079",
+  "u": "",
+  "line": 328,
+  "hits": [
+   "00_数据包.md",
+   "raw/def14a_2026.txt"
+  ]
+ },
+ {
+  "id": "P550",
+  "v": "100",
+  "u": "",
+  "line": 328,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P548",
+  "v": "213903156",
+  "u": "",
+  "line": 328,
+  "hits": [
+   "00_数据包.md",
+   "raw/def14a_2026.txt"
+  ]
+ },
+ {
+  "id": "P561",
+  "v": "52.7",
+  "u": "%",
+  "line": 337,
+  "hits": [
+   "raw/10k_2025.txt"
+  ]
+ },
+ {
+  "id": "P570",
+  "v": "385",
+  "u": "M",
+  "line": 346,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P571",
+  "v": "30.5",
+  "u": "%",
+  "line": 347,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/val_final2_log.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P575",
+  "v": "49.5",
+  "u": "B",
+  "line": 355,
+  "hits": [
+   "00_数据包.md"
+  ]
+ },
+ {
+  "id": "P579",
+  "v": "567.7",
+  "u": "B",
+  "line": 355,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt"
+  ]
+ },
+ {
+  "id": "P582",
+  "v": "18",
+  "u": "",
+  "line": 371,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P585",
+  "v": "224532",
+  "u": "",
+  "line": 383,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt"
+  ]
+ },
+ {
+  "id": "P589",
+  "v": "73.15",
+  "u": "%",
+  "line": 383,
+  "hits": [
+   "raw/financial_rigor_log3.txt"
+  ]
+ },
+ {
+  "id": "P596",
+  "v": "40",
+  "u": "%",
+  "line": 384,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P607",
+  "v": "24",
+  "u": "",
+  "line": 388,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P601",
+  "v": "16",
+  "u": "%",
+  "line": 388,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P614",
+  "v": "123",
+  "u": "B",
+  "line": 389,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P610",
+  "v": "1.25",
+  "u": "",
+  "line": 389,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P615",
+  "v": "15",
+  "u": "%",
+  "line": 390,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P625",
+  "v": "1.25",
+  "u": "",
+  "line": 399,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P624",
+  "v": "471098",
+  "u": "",
+  "line": 399,
+  "hits": [
+   "00_数据包.md",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P635",
+  "v": "54.5",
+  "u": "%",
+  "line": 399,
+  "hits": []
+ },
+ {
+  "id": "P641",
+  "v": "5.9",
+  "u": "B",
+  "line": 412,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/val_final2_log.txt"
+  ]
+ },
+ {
+  "id": "P644",
+  "v": "195",
+  "u": "B",
+  "line": 418,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt"
+  ]
+ },
+ {
+  "id": "P653",
+  "v": "200",
+  "u": "B",
+  "line": 421,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/financial_rigor_log.txt"
+  ]
+ },
+ {
+  "id": "P676",
+  "v": "0.34",
+  "u": "%",
+  "line": 440,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P678",
+  "v": "16",
+  "u": "%",
+  "line": 444,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P683",
+  "v": "828",
+  "u": "",
+  "line": 457,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P694",
+  "v": "55.07",
+  "u": "%",
+  "line": 459,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P691",
+  "v": "14.64",
+  "u": "",
+  "line": 459,
+  "hits": [
+   "00_数据包.md",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt"
+  ]
+ },
+ {
+  "id": "P698",
+  "v": "129584",
+  "u": "",
+  "line": 460,
+  "hits": [
+   "00_数据包.md",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P706",
+  "v": "134234.48",
+  "u": "",
+  "line": 462,
+  "hits": [
+   "00_数据包.md",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log3.txt"
+  ]
+ },
+ {
+  "id": "P707",
+  "v": "471098",
+  "u": "",
+  "line": 462,
+  "hits": [
+   "00_数据包.md",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P710",
+  "v": "156976",
+  "u": "",
+  "line": 463,
+  "hits": [
+   "00_数据包.md",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P725",
+  "v": "3441336",
+  "u": "",
+  "line": 466,
+  "hits": [
+   "00_数据包.md",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt"
+  ]
+ },
+ {
+  "id": "P734",
+  "v": "168.46",
+  "u": "",
+  "line": 468,
+  "hits": [
+   "00_数据包.md"
+  ]
+ },
+ {
+  "id": "P739",
+  "v": "3441336",
+  "u": "",
+  "line": 469,
+  "hits": [
+   "00_数据包.md",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt"
+  ]
+ },
+ {
+  "id": "P741",
+  "v": "2.13",
+  "u": "%",
+  "line": 470,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P745",
+  "v": "0.3144",
+  "u": "%",
+  "line": 471,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P759",
+  "v": "114767",
+  "u": "",
+  "line": 474,
+  "hits": [
+   "00_数据包.md",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P763",
+  "v": "129823",
+  "u": "",
+  "line": 474,
+  "hits": [
+   "00_数据包.md",
+   "raw/financial_rigor_log.txt"
+  ]
+ },
+ {
+  "id": "P772",
+  "v": "61",
+  "u": "",
+  "line": 476,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P776",
+  "v": "134234.48",
+  "u": "",
+  "line": 482,
+  "hits": [
+   "00_数据包.md",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log3.txt"
+  ]
+ },
+ {
+  "id": "P783",
+  "v": "10.0278",
+  "u": "",
+  "line": 483,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P788",
+  "v": "10.5345",
+  "u": "",
+  "line": 484,
+  "hits": []
+ },
+ {
+  "id": "P793",
+  "v": "9.9594",
+  "u": "",
+  "line": 485,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P806",
+  "v": "12.1429",
+  "u": "",
+  "line": 494,
+  "hits": [
+   "raw/10q_q3_2026.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P812",
+  "v": "54.45",
+  "u": "",
+  "line": 495,
+  "hits": [
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P822",
+  "v": "24.0",
+  "u": "",
+  "line": 498,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P852",
+  "v": "0.818",
+  "u": "",
+  "line": 507,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/val_final2_log.txt",
+   "raw/financial_rigor_log.txt"
+  ]
+ },
+ {
+  "id": "P873",
+  "v": "33.5",
+  "u": "%",
+  "line": 509,
+  "hits": [
+   "raw/val_final2_log.txt"
+  ]
+ },
+ {
+  "id": "P878",
+  "v": "24",
+  "u": "",
+  "line": 509,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P883",
+  "v": "627",
+  "u": "B",
+  "line": 509,
+  "hits": [
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/val_final2_log.txt"
+  ]
+ },
+ {
+  "id": "P885",
+  "v": "610100",
+  "u": "",
+  "line": 511,
+  "hits": []
+ },
+ {
+  "id": "P903",
+  "v": "6.22",
+  "u": "%",
+  "line": 515,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log4.txt"
+  ]
+ },
+ {
+  "id": "P921",
+  "v": "6.38",
+  "u": "%",
+  "line": 517,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P926",
+  "v": "25",
+  "u": "%",
+  "line": 517,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P930",
+  "v": "335.45",
+  "u": "",
+  "line": 519,
+  "hits": [
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P932",
+  "v": "294.68",
+  "u": "",
+  "line": 519,
+  "hits": [
+   "raw/t4_report_cmd_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P938",
+  "v": "19",
+  "u": "",
+  "line": 520,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P946",
+  "v": "11.5",
+  "u": "%",
+  "line": 530,
+  "hits": [
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/val_final2_log.txt"
+  ]
+ },
+ {
+  "id": "P947",
+  "v": "4.97",
+  "u": "%",
+  "line": 530,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P950",
+  "v": "28.73",
+  "u": "%",
+  "line": 531,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P955",
+  "v": "690.1",
+  "u": "B",
+  "line": 540,
+  "hits": [
+   "raw/val_final2_log.txt"
+  ]
+ },
+ {
+  "id": "P960",
+  "v": "1524076",
+  "u": "",
+  "line": 540,
+  "hits": [
+   "raw/val_final2_log.txt"
+  ]
+ },
+ {
+  "id": "P972",
+  "v": "2688636",
+  "u": "",
+  "line": 541,
+  "hits": [
+   "raw/val_final2_log.txt"
+  ]
+ },
+ {
+  "id": "P965",
+  "v": "5.5",
+  "u": "%",
+  "line": 541,
+  "hits": [
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P964",
+  "v": "9.0",
+  "u": "%",
+  "line": 541,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P969",
+  "v": "18.010",
+  "u": "",
+  "line": 541,
+  "hits": [
+   "00_数据包.md",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P978",
+  "v": "33.5",
+  "u": "%",
+  "line": 542,
+  "hits": [
+   "raw/val_final2_log.txt"
+  ]
+ },
+ {
+  "id": "P982",
+  "v": "1.99",
+  "u": "",
+  "line": 542,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/financial_rigor_log3.txt"
+  ]
+ },
+ {
+  "id": "P977",
+  "v": "6.5",
+  "u": "%",
+  "line": 542,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt"
+  ]
+ },
+ {
+  "id": "P981",
+  "v": "21.719",
+  "u": "",
+  "line": 542,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/val_final2_log.txt",
+   "raw/financial_rigor_log3.txt"
+  ]
+ },
+ {
+  "id": "P1001",
+  "v": "5.68",
+  "u": "%",
+  "line": 547,
+  "hits": [
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt"
+  ]
+ },
+ {
+  "id": "P998",
+  "v": "50",
+  "u": "",
+  "line": 547,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P997",
+  "v": "6.0",
+  "u": "",
+  "line": 547,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P999",
+  "v": "3.70",
+  "u": "%",
+  "line": 547,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P1017",
+  "v": "1188",
+  "u": "",
+  "line": 549,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt"
+  ]
+ },
+ {
+  "id": "P1012",
+  "v": "0.29",
+  "u": "",
+  "line": 549,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1045",
+  "v": "14.64",
+  "u": "",
+  "line": 557,
+  "hits": [
+   "00_数据包.md",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt"
+  ]
+ },
+ {
+  "id": "P1048",
+  "v": "391.43",
+  "u": "",
+  "line": 558,
+  "hits": [
+   "00_数据包.md",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P1050",
+  "v": "61",
+  "u": "",
+  "line": 558,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1060",
+  "v": "12",
+  "u": "",
+  "line": 562,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1063",
+  "v": "4.97",
+  "u": "%",
+  "line": 563,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1072",
+  "v": "219.01",
+  "u": "",
+  "line": 570,
+  "hits": []
+ },
+ {
+  "id": "P1077",
+  "v": "13.33",
+  "u": "",
+  "line": 571,
+  "hits": [
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P1080",
+  "v": "93.16",
+  "u": "",
+  "line": 571,
+  "hits": [
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P1082",
+  "v": "110.41",
+  "u": "",
+  "line": 571,
+  "hits": [
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P1084",
+  "v": "18.5",
+  "u": "%",
+  "line": 572,
+  "hits": [
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P1089",
+  "v": "4.49",
+  "u": "%",
+  "line": 573,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P1097",
+  "v": "50",
+  "u": "",
+  "line": 578,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1114",
+  "v": "129584",
+  "u": "",
+  "line": 586,
+  "hits": [
+   "00_数据包.md",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P1121",
+  "v": "12",
+  "u": "%",
+  "line": 588,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1135",
+  "v": "110",
+  "u": "",
+  "line": 590,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1129",
+  "v": "2.20",
+  "u": "%",
+  "line": 590,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P1132",
+  "v": "219.01",
+  "u": "",
+  "line": 590,
+  "hits": []
+ },
+ {
+  "id": "P1142",
+  "v": "2.20",
+  "u": "%",
+  "line": 605,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P1161",
+  "v": "110",
+  "u": "",
+  "line": 614,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1168",
+  "v": "4.19",
+  "u": "%",
+  "line": 623,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log3.txt"
+  ]
+ },
+ {
+  "id": "P1166",
+  "v": "55",
+  "u": "%",
+  "line": 623,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1172",
+  "v": "567.7",
+  "u": "B",
+  "line": 625,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt"
+  ]
+ },
+ {
+  "id": "P1193",
+  "v": "7.82",
+  "u": "%",
+  "line": 644,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P1199",
+  "v": "128169",
+  "u": "",
+  "line": 646,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt"
+  ]
+ },
+ {
+  "id": "P1202",
+  "v": "128169",
+  "u": "",
+  "line": 659,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt"
+  ]
+ },
+ {
+  "id": "P1223",
+  "v": "131953",
+  "u": "",
+  "line": 707,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt"
+  ]
+ },
+ {
+  "id": "P1239",
+  "v": "0.5738",
+  "u": "%",
+  "line": 713,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/val_final2_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P1260",
+  "v": "920113",
+  "u": "",
+  "line": 718,
+  "hits": []
+ },
+ {
+  "id": "P1258",
+  "v": "402836",
+  "u": "",
+  "line": 718,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1254",
+  "v": "39157",
+  "u": "",
+  "line": 718,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/q3_2026_press.txt"
+  ]
+ },
+ {
+  "id": "P1262",
+  "v": "279.92",
+  "u": "",
+  "line": 727,
+  "hits": [
+   "00_数据包.md",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1263",
+  "v": "10.9187",
+  "u": "",
+  "line": 727,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/calc_summary.txt"
+  ]
+ },
+ {
+  "id": "P1275",
+  "v": "5.27",
+  "u": "%",
+  "line": 728,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P1283",
+  "v": "205",
+  "u": "B",
+  "line": 735,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/financial_rigor_log.txt"
+  ]
+ },
+ {
+  "id": "P1281",
+  "v": "4.97",
+  "u": "%",
+  "line": 735,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1282",
+  "v": "1.05",
+  "u": "",
+  "line": 735,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt"
+  ]
+ },
+ {
+  "id": "P1284",
+  "v": "11.5",
+  "u": "%",
+  "line": 736,
+  "hits": [
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/val_final2_log.txt"
+  ]
+ },
+ {
+  "id": "P1288",
+  "v": "20",
+  "u": "%",
+  "line": 745,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1289",
+  "v": "11.2500",
+  "u": "",
+  "line": 745,
+  "hits": [
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P1294",
+  "v": "20",
+  "u": "%",
+  "line": 747,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1300",
+  "v": "7.8219",
+  "u": "",
+  "line": 753,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P1311",
+  "v": "13.3333",
+  "u": "",
+  "line": 755,
+  "hits": [
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P1315",
+  "v": "20",
+  "u": "%",
+  "line": 761,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1324",
+  "v": "7.8219",
+  "u": "",
+  "line": 762,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P1329",
+  "v": "4.8594",
+  "u": "",
+  "line": 763,
+  "hits": [
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P1336",
+  "v": "5.52",
+  "u": "%",
+  "line": 766,
+  "hits": [
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P1342",
+  "v": "2.4380",
+  "u": "%",
+  "line": 772,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1337",
+  "v": "20",
+  "u": "%",
+  "line": 772,
+  "hits": [
+   "00_数据包.md",
+   "raw/10q_q3_2026.txt",
+   "raw/10k_2025.txt",
+   "raw/def14a_2026.txt",
+   "raw/q3_2026_press.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1343",
+  "v": "0.3401",
+  "u": "%",
+  "line": 772,
+  "hits": [
+   "00_数据包.md",
+   "raw/10k_2025.txt",
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/financial_rigor_log.txt",
+   "raw/financial_rigor_log3.txt",
+   "raw/financial_rigor_log4.txt",
+   "raw/calc_summary2.txt"
+  ]
+ },
+ {
+  "id": "P1347",
+  "v": "13.3333",
+  "u": "",
+  "line": 773,
+  "hits": [
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt",
+   "raw/val_final2_log.txt",
+   "raw/t4_reverse_dcf_log.txt"
+  ]
+ },
+ {
+  "id": "P1348",
+  "v": "11.6667",
+  "u": "",
+  "line": 774,
+  "hits": [
+   "raw/t4_final_tool_log.txt",
+   "raw/t4_report_cmd_log.txt"
+  ]
+ }
+]

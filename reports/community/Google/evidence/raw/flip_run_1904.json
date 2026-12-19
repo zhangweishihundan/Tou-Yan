@@ -1,0 +1,98 @@
+{
+ "audit": "PASS",
+ "currency": "USD",
+ "delta": "0.0200",
+ "flipped": false,
+ "payout": "0.0000",
+ "pe_held_fixed": false,
+ "r": "0.1000",
+ "roic": "0.2000",
+ "tiers": [
+  {
+   "flipped": false,
+   "g": "0.0200",
+   "irr10_base": "-7.8200",
+   "observations": {
+    "r": {
+     "exit_pe": "11.2500",
+     "irr10": "-7.8200",
+     "r": "0.1000",
+     "verdict": "FAIL"
+    },
+    "r+delta": {
+     "exit_pe": "9.0000",
+     "irr10": "-9.8542",
+     "r": "0.1200",
+     "verdict": "FAIL"
+    },
+    "r-delta": {
+     "exit_pe": "15.0000",
+     "irr10": "-5.1296",
+     "r": "0.0800",
+     "verdict": "FAIL"
+    }
+   },
+   "pe_base": "11.2500",
+   "tier": "悲",
+   "verdict_at_r": "FAIL"
+  },
+  {
+   "flipped": false,
+   "g": "0.0300",
+   "irr10_base": "-1.7400",
+   "observations": {
+    "r": {
+     "exit_pe": "12.1429",
+     "irr10": "-1.7400",
+     "r": "0.1000",
+     "verdict": "FAIL"
+    },
+    "r+delta": {
+     "exit_pe": "9.4444",
+     "irr10": "-4.1787",
+     "r": "0.1200",
+     "verdict": "FAIL"
+    },
+    "r-delta": {
+     "exit_pe": "17.0000",
+     "irr10": "1.6224",
+     "r": "0.0800",
+     "verdict": "FAIL"
+    }
+   },
+   "pe_base": "12.1429",
+   "tier": "基",
+   "verdict_at_r": "FAIL"
+  },
+  {
+   "flipped": false,
+   "g": "0.0400",
+   "irr10_base": "2.3000",
+   "observations": {
+    "r": {
+     "exit_pe": "13.3333",
+     "irr10": "2.3000",
+     "r": "0.1000",
+     "verdict": "FAIL"
+    },
+    "r+delta": {
+     "exit_pe": "10.0000",
+     "irr10": "-0.6010",
+     "r": "0.1200",
+     "verdict": "FAIL"
+    },
+    "r-delta": {
+     "exit_pe": "20.0000",
+     "irr10": "6.5332",
+     "r": "0.0800",
+     "verdict": "FAIL"
+    }
+   },
+   "pe_base": "13.3333",
+   "tier": "乐",
+   "verdict_at_r": "FAIL"
+  }
+ ],
+ "verdict": "STABLE",
+ "years": 10
+}

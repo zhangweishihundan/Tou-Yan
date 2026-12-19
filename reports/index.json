@@ -1,8 +1,19 @@
 {
-  "count": 2543,
-  "published": 2332,
-  "drafts": 211,
+  "count": 2549,
+  "published": 2333,
+  "drafts": 216,
   "reports": [
+    {
+      "title": "工具自检记录 — Alphabet/Google（GOOGL）投研链路准出复核",
+      "path": "reports/community/Google/evidence/工具自检记录.md",
+      "bucket": "其他",
+      "group": "community",
+      "series": "Google",
+      "type": "底稿",
+      "date": "2026-12-19",
+      "date_source": "正文",
+      "ticker": ""
+    },
     {
       "title": "大空头：京东市销率不足0.20倍，百度总现金比市值高约25%",
       "path": "reports/恒生科技/恒生科技-公众号-纯文字版-20261219.md",
@@ -45,6 +56,61 @@
       "type": "估值仓位",
       "date": "2026-12-19",
       "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Alphabet (GOOGL) 投资研究报告 — 四大师框架综合分析",
+      "path": "reports/community/Google/谷歌投资研究报告-20261218.md",
+      "bucket": "其他",
+      "group": "community",
+      "series": "Google",
+      "type": "研究",
+      "date": "2026-12-18",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Alphabet (GOOGL) — 步骤四/六：芒格逆向风险清单 + 李录行业与文明趋势",
+      "path": "reports/community/Google/evidence/02_逆向风险与行业趋势.md",
+      "bucket": "其他",
+      "group": "community",
+      "series": "Google",
+      "type": "底稿",
+      "date": "2026-12-18",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "Alphabet (GOOGL) — 第二步：生意本质 + 第三步：护城河评估",
+      "path": "reports/community/Google/evidence/01_生意本质与护城河.md",
+      "bucket": "其他",
+      "group": "community",
+      "series": "Google",
+      "type": "底稿",
+      "date": "2026-12-18",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "Alphabet (GOOGL) 数据包 — 步骤一",
+      "path": "reports/community/Google/evidence/00_数据包.md",
+      "bucket": "其他",
+      "group": "community",
+      "series": "Google",
+      "type": "底稿",
+      "date": "2026-12-18",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "Alphabet (GOOGL) — 第五步：管理层评估 + 第七步：估值与安全边际",
+      "path": "reports/community/Google/evidence/03_管理层与估值.md",
+      "bucket": "其他",
+      "group": "community",
+      "series": "Google",
+      "type": "底稿",
+      "date": "2026-12-17",
+      "date_source": "正文",
       "ticker": ""
     },
     {

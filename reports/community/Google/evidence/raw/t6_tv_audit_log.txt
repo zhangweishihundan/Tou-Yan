@@ -1,0 +1,88 @@
+{
+ "checks": {
+  "C1": {
+   "band": [
+    "0.0900",
+    "0.1150"
+   ],
+   "currency": "USD",
+   "g_max": "0.0400",
+   "ok": true,
+   "problems": [],
+   "r": "0.1000",
+   "rule": "C1 币种与 r 区间",
+   "same_currency_r_and_g": true
+  },
+  "C2": {
+   "min_width_required": "5.00",
+   "ok": true,
+   "problems": [],
+   "rule": "C2 每档 r-g ≥ 5pp",
+   "tiers": [
+    {
+     "g": "2.00",
+     "ok": true,
+     "width": "8.00"
+    },
+    {
+     "g": "3.00",
+     "ok": true,
+     "width": "7.00"
+    },
+    {
+     "g": "4.00",
+     "ok": true,
+     "width": "6.00"
+    }
+   ],
+   "upside_only": false
+  },
+  "C3": {
+   "beta": "1.0500",
+   "note": "未建模风险必须写进报告的「限制」一节",
+   "ok": true,
+   "problems": [],
+   "rf": "0.0497",
+   "risks": [
+    {
+     "name": "反垄断救济",
+     "placement": "情景",
+     "prob": "中"
+    },
+    {
+     "name": "AI资本开支回报不及预期",
+     "placement": "情景",
+     "prob": "中高"
+    },
+    {
+     "name": "搜索变现被AI侵蚀",
+     "placement": "情景",
+     "prob": "中"
+    },
+    {
+     "name": "AI消费入口替代",
+     "placement": "情景",
+     "prob": "中"
+    },
+    {
+     "name": "AI监管黑天鹅",
+     "placement": "未建模",
+     "prob": "低"
+    }
+   ],
+   "rule": "C3 离散风险出 r/β",
+   "unmodeled": [
+    "AI监管黑天鹅"
+   ]
+  }
+ },
+ "currency": "USD",
+ "g": [
+  "0.0200",
+  "0.0300",
+  "0.0400"
+ ],
+ "problems": [],
+ "r": "0.1000",
+ "verdict": "PASS"
+}

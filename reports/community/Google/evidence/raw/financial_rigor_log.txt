@@ -1,0 +1,234 @@
+### CMD: python -X utf8 financial_rigor.py verify-market-cap --price 279.92 --shares 12294000000 --reported 3441336480000 --currency USD
+{
+ "calculated": "3441336480000.00",
+ "currency": "USD",
+ "deviation_pct": "0.0000",
+ "price": "279.9200",
+ "reported": "3441336480000.00",
+ "shares": "12294000000.00",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py verify-market-cap --price 275.29 --shares 12294000000 --reported 3384164676000 --currency USD
+{
+ "calculated": "3384415260000.00",
+ "currency": "USD",
+ "deviation_pct": "0.0074",
+ "price": "275.2900",
+ "reported": "3384164676000.00",
+ "shares": "12294000000.00",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py verify-valuation --price 279.92 --eps 19.12 --bvps 53.65 --fcf-per-share 1.61 --dividend 0.88 --currency USD
+{
+ "currency": "USD",
+ "dividend_yield_pct": "0.3144",
+ "earnings_yield_pct": "6.8305",
+ "fcf_yield_pct": "0.5752",
+ "missing": [],
+ "pb": "5.2175",
+ "pe": "14.6402",
+ "price": "279.9200",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field FY2025 revenue --values {"SEC 10-K": 402836, "stockanalysis": 402836} --unit USD million
+{
+ "deviation_pct": "0.0000",
+ "field": "FY2025 revenue",
+ "sources": {
+  "SEC 10-K": "402836.0000",
+  "stockanalysis": "402836.0000"
+ },
+ "spread": "0.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field TTM revenue Q3 2026 --values {"stockanalysis": 471098, "SEC derived 402836-289007+357269": 471098} --unit USD million
+{
+ "deviation_pct": "0.0000",
+ "field": "TTM revenue Q3 2026",
+ "sources": {
+  "SEC derived 402836-289007+357269": "471098.0000",
+  "stockanalysis": "471098.0000"
+ },
+ "spread": "0.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field Q3 2026 revenue --values {"SEC 8-K": 127577, "stockanalysis": 127577} --unit USD million
+{
+ "deviation_pct": "0.0000",
+ "field": "Q3 2026 revenue",
+ "sources": {
+  "SEC 8-K": "127577.0000",
+  "stockanalysis": "127577.0000"
+ },
+ "spread": "0.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field FY2025 net income --values {"SEC 10-K": 132170, "stockanalysis": 132170} --unit USD million
+{
+ "deviation_pct": "0.0000",
+ "field": "FY2025 net income",
+ "sources": {
+  "SEC 10-K": "132170.0000",
+  "stockanalysis": "132170.0000"
+ },
+ "spread": "0.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field FY2025 gross profit --values {"SEC 10-K 402836-162535": 240301, "stockanalysis": 240301} --unit USD million
+{
+ "deviation_pct": "0.0000",
+ "field": "FY2025 gross profit",
+ "sources": {
+  "SEC 10-K 402836-162535": "240301.0000",
+  "stockanalysis": "240301.0000"
+ },
+ "spread": "0.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field FY2025 operating income --values {"SEC 10-K": 129039, "stockanalysis": 129039} --unit USD million
+{
+ "deviation_pct": "0.0000",
+ "field": "FY2025 operating income",
+ "sources": {
+  "SEC 10-K": "129039.0000",
+  "stockanalysis": "129039.0000"
+ },
+ "spread": "0.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field FY2025 FCF --values {"SEC 10-K 164713-91447": 73266, "stockanalysis": 73266} --unit USD million
+{
+ "deviation_pct": "0.0000",
+ "field": "FY2025 FCF",
+ "sources": {
+  "SEC 10-K 164713-91447": "73266.0000",
+  "stockanalysis": "73266.0000"
+ },
+ "spread": "0.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field Q3 2026 cash plus ST investments --values {"SEC 8-K": 265098, "stockanalysis": 265098} --unit USD million
+{
+ "deviation_pct": "0.0000",
+ "field": "Q3 2026 cash plus ST investments",
+ "sources": {
+  "SEC 8-K": "265098.0000",
+  "stockanalysis": "265098.0000"
+ },
+ "spread": "0.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field Q3 2026 total debt SEC-basis --values {"SEC 10-Q 125102+1016+3705": 129823, "stockanalysis": 150331} --unit USD million
+{
+ "deviation_pct": "13.6419",
+ "field": "Q3 2026 total debt SEC-basis",
+ "flag": "OVER_1PCT",
+ "hint": "偏差超 1%，必须标注口径差异（GAAP/Non-GAAP、财年错位、汇率）",
+ "sources": {
+  "SEC 10-Q 125102+1016+3705": "129823.0000",
+  "stockanalysis": "150331.0000"
+ },
+ "spread": "20508.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "REJECT"
+}
+exit=1
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field FY2025 ROE --values {"SEC computed 132170/415265": 0.3183, "stockanalysis": 0.3183} --unit ratio
+{
+ "deviation_pct": "0.0000",
+ "field": "FY2025 ROE",
+ "sources": {
+  "SEC computed 132170/415265": "0.3183",
+  "stockanalysis": "0.3183"
+ },
+ "spread": "0.0000",
+ "threshold_pct": "1.0000",
+ "unit": "ratio",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field shares outstanding Q3 2026 --values {"SEC 10-Q": 12294, "stockanalysis": 12294} --unit million shares
+{
+ "deviation_pct": "0.0000",
+ "field": "shares outstanding Q3 2026",
+ "sources": {
+  "SEC 10-Q": "12294.0000",
+  "stockanalysis": "12294.0000"
+ },
+ "spread": "0.0000",
+ "threshold_pct": "1.0000",
+ "unit": "million shares",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field FY2025 capex --values {"SEC 10-K": 91447, "stockanalysis": 91447} --unit USD million
+{
+ "deviation_pct": "0.0000",
+ "field": "FY2025 capex",
+ "sources": {
+  "SEC 10-K": "91447.0000",
+  "stockanalysis": "91447.0000"
+ },
+ "spread": "0.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "PASS"
+}
+exit=0
+
+### CMD: python -X utf8 financial_rigor.py cross-validate --field FY2025 OCF --values {"SEC 10-K": 164713, "stockanalysis": 164713} --unit USD million
+{
+ "deviation_pct": "0.0000",
+ "field": "FY2025 OCF",
+ "sources": {
+  "SEC 10-K": "164713.0000",
+  "stockanalysis": "164713.0000"
+ },
+ "spread": "0.0000",
+ "threshold_pct": "1.0000",
+ "unit": "USD million",
+ "verdict": "PASS"
+}
+exit=0

@@ -1,0 +1,564 @@
+### three-scenario
+{
+ "currency": "USD",
+ "eps": "10.9187",
+ "order": [
+  "乐观",
+  "中性",
+  "悲观"
+ ],
+ "order_note": "growth / pe 必须按 乐观,中性,悲观 顺序传；顺序错了三档全反",
+ "price": "279.9200",
+ "scenarios": [
+  {
+   "annualized_pct": "6.22",
+   "eps_end": "13.9772",
+   "exit_pe": "24.00",
+   "growth_pct": "8.58",
+   "implied_mcap_yi": "41240.59",
+   "scenario": "乐观",
+   "target_price": "335.45",
+   "upside_pct": "19.84"
+  },
+  {
+   "annualized_pct": "1.73",
+   "eps_end": "12.3815",
+   "exit_pe": "23.80",
+   "growth_pct": "4.28",
+   "implied_mcap_yi": "36227.98",
+   "scenario": "中性",
+   "target_price": "294.68",
+   "upside_pct": "5.27"
+  },
+  {
+   "annualized_pct": "-15.28",
+   "eps_end": "8.9594",
+   "exit_pe": "19.00",
+   "growth_pct": "-6.38",
+   "implied_mcap_yi": "20927.80",
+   "scenario": "悲观",
+   "target_price": "170.23",
+   "upside_pct": "-39.19"
+  }
+ ],
+ "shares_yi": "122.9400",
+ "verdict": "OK",
+ "years": 3
+}
+exit=0
+=== audit ===
+{
+ "checks": {
+  "C1": {
+   "band": [
+    "0.0900",
+    "0.1150"
+   ],
+   "currency": "USD",
+   "g_max": "0.0400",
+   "ok": true,
+   "problems": [],
+   "r": "0.1000",
+   "rule": "C1 币种与 r 区间",
+   "same_currency_r_and_g": true
+  },
+  "C2": {
+   "min_width_required": "5.00",
+   "ok": true,
+   "problems": [],
+   "rule": "C2 每档 r-g ≥ 5pp",
+   "tiers": [
+    {
+     "g": "2.00",
+     "ok": true,
+     "width": "8.00"
+    },
+    {
+     "g": "3.00",
+     "ok": true,
+     "width": "7.00"
+    },
+    {
+     "g": "4.00",
+     "ok": true,
+     "width": "6.00"
+    }
+   ],
+   "upside_only": false
+  },
+  "C3": {
+   "beta": "1.0500",
+   "note": "未建模风险必须写进报告的「限制」一节",
+   "ok": true,
+   "problems": [],
+   "rf": "0.0497",
+   "risks": [
+    {
+     "name": "反垄断救济",
+     "placement": "情景",
+     "prob": "中"
+    },
+    {
+     "name": "AI资本开支回报不及预期",
+     "placement": "情景",
+     "prob": "中高"
+    },
+    {
+     "name": "搜索变现被AI侵蚀",
+     "placement": "情景",
+     "prob": "中"
+    },
+    {
+     "name": "AI消费入口替代",
+     "placement": "情景",
+     "prob": "中"
+    },
+    {
+     "name": "AI监管黑天鹅",
+     "placement": "未建模",
+     "prob": "低"
+    }
+   ],
+   "rule": "C3 离散风险出 r/β",
+   "unmodeled": [
+    "AI监管黑天鹅"
+   ]
+  }
+ },
+ "currency": "USD",
+ "g": [
+  "0.0200",
+  "0.0300",
+  "0.0400"
+ ],
+ "problems": [],
+ "r": "0.1000",
+ "verdict": "PASS"
+}
+exit=0
+=== pe g2 ===
+{
+ "earnings_yield_pct": "8.8889",
+ "formula": "(1 - g/ROIC) / (r - g)",
+ "g": "0.0200",
+ "pe": "11.2500",
+ "r": "0.1000",
+ "roic": "0.2000",
+ "verdict": "OK"
+}
+=== pe g3 ===
+{
+ "earnings_yield_pct": "8.2353",
+ "formula": "(1 - g/ROIC) / (r - g)",
+ "g": "0.0300",
+ "pe": "12.1429",
+ "r": "0.1000",
+ "roic": "0.2000",
+ "verdict": "OK"
+}
+=== pe g4 ===
+{
+ "earnings_yield_pct": "7.5000",
+ "formula": "(1 - g/ROIC) / (r - g)",
+ "g": "0.0400",
+ "pe": "13.3333",
+ "r": "0.1000",
+ "roic": "0.2000",
+ "verdict": "OK"
+}
+=== irr bear ===
+{
+ "exit_pe": "11.2500",
+ "irr_pct": "-7.8219",
+ "mcap": "3441336.48",
+ "model": "mcap*(1+irr)^n = profit*pe + mcap*payout*n",
+ "multiple": "0.4429",
+ "payout": "0.0000",
+ "profit": "135473.38",
+ "terminal_mcap": "1524075.53",
+ "verdict": "OK",
+ "years": 10
+}
+=== irr base ===
+{
+ "exit_pe": "12.1429",
+ "irr_pct": "-2.4380",
+ "mcap": "3441336.48",
+ "model": "mcap*(1+irr)^n = profit*pe + mcap*payout*n",
+ "multiple": "0.7813",
+ "payout": "0.0000",
+ "profit": "221417.08",
+ "terminal_mcap": "2688645.46",
+ "verdict": "OK",
+ "years": 10
+}
+=== irr bull ===
+{
+ "exit_pe": "13.3333",
+ "irr_pct": "0.3401",
+ "mcap": "3441336.48",
+ "model": "mcap*(1+irr)^n = profit*pe + mcap*payout*n",
+ "multiple": "1.0345",
+ "payout": "0.0000",
+ "profit": "267014.40",
+ "terminal_mcap": "3560183.10",
+ "verdict": "OK",
+ "years": 10
+}
+=== flip ===
+{
+ "audit": "PASS",
+ "currency": "USD",
+ "delta": "0.0200",
+ "flipped": false,
+ "payout": "0.0000",
+ "pe_held_fixed": false,
+ "r": "0.1000",
+ "roic": "0.2000",
+ "tiers": [
+  {
+   "flipped": false,
+   "g": "0.0200",
+   "irr10_base": "-7.8219",
+   "observations": {
+    "r": {
+     "exit_pe": "11.2500",
+     "irr10": "-7.8219",
+     "r": "0.1000",
+     "verdict": "FAIL"
+    },
+    "r+delta": {
+     "exit_pe": "9.0000",
+     "irr10": "-9.8560",
+     "r": "0.1200",
+     "verdict": "FAIL"
+    },
+    "r-delta": {
+     "exit_pe": "15.0000",
+     "irr10": "-5.1316",
+     "r": "0.0800",
+     "verdict": "FAIL"
+    }
+   },
+   "pe_base": "11.2500",
+   "tier": "悲",
+   "verdict_at_r": "FAIL"
+  },
+  {
+   "flipped": false,
+   "g": "0.0300",
+   "irr10_base": "-2.4380",
+   "observations": {
+    "r": {
+     "exit_pe": "12.1429",
+     "irr10": "-2.4380",
+     "r": "0.1000",
+     "verdict": "FAIL"
+    },
+    "r+delta": {
+     "exit_pe": "9.4444",
+     "irr10": "-4.8594",
+     "r": "0.1200",
+     "verdict": "FAIL"
+    },
+    "r-delta": {
+     "exit_pe": "17.0000",
+     "irr10": "0.9005",
+     "r": "0.0800",
+     "verdict": "FAIL"
+    }
+   },
+   "pe_base": "12.1429",
+   "tier": "基",
+   "verdict_at_r": "FAIL"
+  },
+  {
+   "flipped": false,
+   "g": "0.0400",
+   "irr10_base": "0.3401",
+   "observations": {
+    "r": {
+     "exit_pe": "13.3333",
+     "irr10": "0.3401",
+     "r": "0.1000",
+     "verdict": "FAIL"
+    },
+    "r+delta": {
+     "exit_pe": "10.0000",
+     "irr10": "-2.5054",
+     "r": "0.1200",
+     "verdict": "FAIL"
+    },
+    "r-delta": {
+     "exit_pe": "20.0000",
+     "irr10": "4.4922",
+     "r": "0.0800",
+     "verdict": "FAIL"
+    }
+   },
+   "pe_base": "13.3333",
+   "tier": "乐",
+   "verdict_at_r": "FAIL"
+  }
+ ],
+ "verdict": "STABLE",
+ "years": 10
+}
+exit=0
+=== check ===
+{
+ "bump": "0.0050",
+ "cells": [
+  {
+   "exit_pe": "11.2500",
+   "g": "0.0200",
+   "name": "Alphabet",
+   "p": "0.1125",
+   "pe_at_g_plus_50bp": "11.6667",
+   "pe_change_pct": "3.70",
+   "spread": "0.0800",
+   "spread_narrow": false,
+   "tier": "悲观"
+  },
+  {
+   "exit_pe": "12.1429",
+   "g": "0.0300",
+   "name": "Alphabet",
+   "p": "0.1214",
+   "pe_at_g_plus_50bp": "12.6923",
+   "pe_change_pct": "4.52",
+   "spread": "0.0700",
+   "spread_narrow": false,
+   "tier": "基准"
+  },
+  {
+   "exit_pe": "13.3333",
+   "g": "0.0400",
+   "name": "Alphabet",
+   "p": "0.1333",
+   "pe_at_g_plus_50bp": "14.0909",
+   "pe_change_pct": "5.68",
+   "spread": "0.0600",
+   "spread_narrow": false,
+   "tier": "乐观"
+  }
+ ],
+ "cells_flagged": 0,
+ "cells_total": 3,
+ "check": "denominator_width",
+ "currency": "USD",
+ "g_shift": "0.0000",
+ "min_width_required": "5.00",
+ "r": "0.1000",
+ "rf": "0.0497",
+ "verdict": "OK",
+ "why": "分母越窄，永续增速动一点点估值就翻天；pe_change_pct 就是这句话的数",
+ "years": 10
+}
+exit=0
+=== val_final2 ===
+mcap 3441336.48 eps0 10.9187 PE 25.6368 required_value_10y(@10%) 8925941
+
+== TAM ceiling (tam3 = 2,723.2B) ==
+share_cap 0.20 cap 544.6B 80%cap 435.7B max 3y rev CAGR -2.57%
+share_cap 0.25 cap 680.8B 80%cap 544.6B max 3y rev CAGR 4.95%
+share_cap 0.30 cap 817.0B 80%cap 653.6B max 3y rev CAGR 11.53%
+80% x 920B(3y rev@25%) = 736090
+
+== 3y scenarios ==
+乐观 revCAGR 10.00% rev3 627.0B opM 33.5% EBIT3 210055.53 NI3 171825.42 EPS3 13.9764 EPS CAGR 8.58% exitPE 24.0 target 335.43 upside 19.83% ann 6.22% | rev3/TAM3 23.0% of 30%cap80 95.9% of 25%cap80 115.1%
+中性 revCAGR 9.00% rev3 610.1B opM 30.5% EBIT3 186076.10 NI3 152210.25 EPS3 12.3809 EPS CAGR 4.28% exitPE 23.8 target 294.66 upside 5.27% ann 1.73% | rev3/TAM3 22.4% of 30%cap80 93.3% of 25%cap80 112.0%
+悲观 revCAGR 6.00% rev3 561.1B opM 24.0% EBIT3 134660.46 NI3 110152.26 EPS3 8.9598 EPS CAGR -6.38% exitPE 19.0 target 170.24 upside -39.18% ann -15.28% | rev3/TAM3 20.6% of 30%cap80 85.8% of 25%cap80 103.0%
+EV3 (25/50/25) 273.75 vs price 279.92 upside -2.20%
+
+== 10y paths ==
+悲观 rev10 690.1B NI10 135473.38 EPS10 11.019 EPS10/EPS0 1.01x gT 2.00% terminalPE 11.2500 exitEV 1524076 IRR10 -7.82% IRR+div -7.51% EV/mcap 0.443x breakeven exitPE 65.89
+中性 rev10 887.5B NI10 221417.08 EPS10 18.010 EPS10/EPS0 1.65x gT 3.00% terminalPE 12.1429 exitEV 2688636 IRR10 -2.44% IRR+div -2.12% EV/mcap 0.781x breakeven exitPE 40.31
+乐观 rev10 974.4B NI10 267014.40 EPS10 21.719 EPS10/EPS0 1.99x gT 4.00% terminalPE 13.3333 exitEV 3560192 IRR10 0.34% IRR+div 0.65% EV/mcap 1.035x breakeven exitPE 33.43
+
+== reverse DCF (r=10%, 10y, payout 0) ==
+exitPE 24.0 required NI10 371914 required EPS10 30.25 implied 10y EPS CAGR 10.73%
+exitPE 23.8 required NI10 375040 required EPS10 30.51 implied 10y EPS CAGR 10.82%
+exitPE 19.0 required NI10 469786 required EPS10 38.21 implied 10y EPS CAGR 13.35%
+exitPE 16.0 required NI10 557871 required EPS10 45.38 implied 10y EPS CAGR 15.31%
+exitPE 14.0 required NI10 637567 required EPS10 51.86 implied 10y EPS CAGR 16.86%
+exitPE 13.3333 required NI10 669447 required EPS10 54.45 implied 10y EPS CAGR 17.43%
+exitPE 12.1429 required NI10 735075 required EPS10 59.79 implied 10y EPS CAGR 18.54%
+exitPE 11.25 required NI10 793417 required EPS10 64.54 implied 10y EPS CAGR 19.44%
+reverse: EPS10 need at 12% CAGR: 33.91
+exit=0
+=== val_checks ===
+PE_normalized at 52w high 407.79: 37.35 | at 52w low 259: 23.72 | drawdown from high: -31.36% | distance above low: 8.08%
+PE at 391.43 analyst target: 35.85
+GAAP TTM PE 14.64 uses EPS 19.12; normalized EPS 10.9187 -> 25.6368
+
+-- 3y EPS CAGR by scenario (from val_final2 stdout) --
+乐观 EPS3 13.9764 3y CAGR 8.58% total 128.0% of today
+中性 EPS3 12.3809 3y CAGR 4.28% total 113.4% of today
+悲观 EPS3 8.9598 3y CAGR -6.38% total 82.1% of today
+
+-- 10y EPS CAGR by scenario --
+悲观 EPS10 11.019 10y CAGR 0.09%
+中性 EPS10 18.010 10y CAGR 5.13%
+乐观 EPS10 21.719 10y CAGR 7.12%
+
+-- pessimistic exit PE anchor: earnings yield vs rf --
+PE 19.0 earnings yield 5.26% vs rf 4.971% -> ERP 0.29pp
+PE 16.0 earnings yield 6.25% vs rf 4.971% -> ERP 1.28pp
+PE 14.0 earnings yield 7.14% vs rf 4.971% -> ERP 2.17pp
+PE 11.25 earnings yield 8.89% vs rf 4.971% -> ERP 3.92pp
+
+-- dividend yield / total return check --
+div 0.88 / 279.92 = 0.3144%
+3y ann 乐观 6.22% + div 0.3144% = 6.53%
+
+-- SBC & buyback ratios (from data pack / 10-K / 10-Q) --
+SBC 9M26 23.9B / 9M OCF 127,149 = 18.80%
+SBC 9M26 / 9M revenue 357,269 = 6.69%
+SBC 9M26 / TTM normalized NI 134,234 = 17.80%
+unrecognized SBC 61.8B / TTM OCF 179,551 = 34.4%
+
+-- comp ratio sanity --
+PEO 2025 total 10,906,079 / median 310,826 = 35.1
+PEO total as % of PEO CAP 213,903,156: 5.10%
+exit=0
+=== verify-valuation (normalized EPS 10.9187) ===
+{
+ "currency": "USD",
+ "dividend_yield_pct": "0.3144",
+ "earnings_yield_pct": "3.9007",
+ "fcf_yield_pct": "0.5738",
+ "missing": [],
+ "pb": "5.0793",
+ "pe": "25.6368",
+ "price": "279.9200",
+ "verdict": "PASS"
+}
+exit=0
+=== calc ===
+ "value": "16276.3847",
+ "verdict": "OK"
+}
+ "value": "33.3213",
+ "verdict": "OK"
+}
+ "value": "0.5738",
+ "verdict": "OK"
+}
+ "value": "7.3049",
+ "verdict": "OK"
+}
+ "value": "55.0695",
+ "verdict": "OK"
+}
+=== audit rf=4.979% ===
+
+  "C1": {
+   "ok": true,
+   "problems": [],
+   "rule": "C1 币种与 r 区间",
+  "C2": {
+   "ok": true,
+   "problems": [],
+   "rule": "C2 每档 r-g ≥ 5pp",
+     "ok": true,
+     "width": "8.00"
+     "ok": true,
+     "width": "7.00"
+     "ok": true,
+     "width": "6.00"
+  "C3": {
+   "ok": true,
+   "problems": [],
+   "rule": "C3 离散风险出 r/β",
+ "problems": [],
+ "verdict": "PASS"
+
+exit=0
+=== val_t4_extra ===
+== normalized earnings band ==
+A datapack 22% tax on gains: NI 134234.48 EPS 10.9187 PE 25.64
+B pretax ex-gains 158,053 x 0.78: NI 123281.34 EPS 10.0278 PE 27.91
+C pretax ex-gains at TTM effective 18.06 %: NI 129510.96 EPS 10.5345 PE 26.57
+D op income x 0.78: NI 122441.28 EPS 9.9594 PE 28.11
+TTM pretax check 158,826+248,520-119,709 = 287637
+TTM tax check 26,656+47,281-21,994 = 51943
+other income ex-equity TTM = -2106
+
+== TAM ceiling (tam3=2723.2B) ==
+share 0.20 cap 544.6B 80% 435.7B max 3y rev CAGR -2.57%
+share 0.25 cap 680.8B 80% 544.6B max 3y rev CAGR 4.95%
+share 0.30 cap 817.0B 80% 653.6B max 3y rev CAGR 11.53%
+rev3@0.10 627.0B x 3y TAM 23.0% vs 30% cap80 95.9% vs 25% cap80 115.1%
+rev3@0.09 610.1B x 3y TAM 22.4% vs 30% cap80 93.3% vs 25% cap80 112.0%
+rev3@0.06 561.1B x 3y TAM 20.6% vs 30% cap80 85.8% vs 25% cap80 103.0%
+
+== expected 10y IRR (25/50/25) at r=10/8/12% ==
+r10 expected IRR -3.09% (bear/base/bull: -7.82 / -2.44 / 0.34 )
+r8 expected IRR 0.29% (bear/base/bull: -5.13 / 0.90 / 4.49 )
+r12 expected IRR -5.52% (bear/base/bull: -9.86 / -4.86 / -2.51 )
+
+== required EPS growth for 10% return ==
+exitPE 24.0 EPS10 need 30.25 implied 10y EPS CAGR 10.73%
+exitPE 23.8 EPS10 need 30.51 implied 10y EPS CAGR 10.82%
+exitPE 19.0 EPS10 need 38.21 implied 10y EPS CAGR 13.35%
+exitPE 12.1429 EPS10 need 59.79 implied 10y EPS CAGR 18.54%
+
+== buyback / issuance / SBC ==
+9M26 SBC 23,338 vs 9M25 17,882: + 30.51%
+SBC 9M26 / OCF 127,149 = 18.35%
+withholding 9M26 (14,167? see 10-K) vs SBC
+2026 equity raised public 20.5 + private 10.0 + pref 19.0(?) = 49.50 B
+ATM used 12.4B of 40.0B; remaining 27.6B
+Berkshire placement 28M sh @ avg 357.14 USD/share vs today 279.92 -> -21.62%
+FY2025 buyback 45,398 / FCF 73,266 = 62.0%
+exit=0
+=== val_t4_ratios ===
+shares growth 2025->Q3 2026 %: 1.70
+FY2025 avg buyback price 45,398/240: 189.16
+FY2024 avg buyback price 62,047/379: 163.71
+FY2023 avg buyback price 62,184/528: 117.77
+dividends FY25 10,818.72 / normalized NI 134,234.48 %: 8.06
+R&D FY2025 61,087 / revenue 402,836 %: 15.16
+SBC 9M26 23,338 / 9M rev 357,269 %: 6.53
+normalized NI 134,234.48 / TTM rev 471,098 %: 28.49
+pref conversion shares (19.0B / 355.1982): 53491.3
+pref conversion shares (19.0B / 532.6704): 35669.3
+pref dividend 1,188 (19.0B x 6.25%) / norm NI %: 0.89
+PE 25.6368 vs 19 (pessimistic exit) %: 34.93
+GAAP PE 14.64 vs normalized 25.6368 %: 34.93
+GAAP EPS 19.12 / norm 10.9187 - 1 %: 75.11
+analyst target 391.43 / GAAP eps 19.12 PE: 20.47
+SBC 9M26 23,338 / OCF 127,149 %: 18.35
+pref 19B / mcap 3,441,336 %: 0.55
+ATM used 12.4B / mcap 3,441,336 %: 0.36
+public+private 30.5B shares 58M -> all-cissuance 2026: 58.00
+total equity raised 2026 (58M common + 19M pref) / shares: 53521
+2026 buyback = 0 -> dilution 2026 shares 12,088 -> 12,294 %: 1.70
+Berkshire placement avg price 10.0B/28M: 357.14
+price vs placement - 1 %: -99.92
+downside to bear target 170.23 %: -39.19
+neutral target upside %: 5.27
+bull target upside %: 19.84
+EV 25/50/25 target: 273.76
+EV vs price %: -2.20
+FY2025 buyback 45.4B at avg 189.16 -> PE on normalized eps 10.92: 25.64
+FY2025 avg buyback price / normalized EPS (2025 basis ~10) : 18.92
+=== val_t4_fix ===
+pref conversion shares @ $355.1982 (initial): 53.49
+pref conversion shares @ $532.6704 (cap): 35.67
+pref shares as % of 12,294M @ initial: 0.44
+Berkshire private placement avg price (10.0B/28M): 357.14
+price 279.92 vs placement avg - 1: -21.62
+public offering avg price (20.5B/58M): 353.45
+exitPE 24.0 NI10 371,914 EPS10 30.25 10y EPS CAGR 10.73% | with margin 33.5% rev10 1,357,202 10y rev CAGR 11.16%
+exitPE 23.8 NI10 375,040 EPS10 30.51 10y EPS CAGR 10.82% | with margin 30.5% rev10 1,503,225 10y rev CAGR 12.30%
+exitPE 19.0 NI10 469,786 EPS10 38.21 10y EPS CAGR 13.35% | with margin 24.0% rev10 2,392,962 10y rev CAGR 17.65%
+earnings yield at PE 25.6368: 3.9006
+rf 4.979% -> ERP pp: -1.0784
+乐观 EPS3 13.9764 3y EPS CAGR 8.58% x 1.28
+中性 EPS3 12.3809 3y EPS CAGR 4.28% x 1.13
+悲观 EPS3 8.9598 3y EPS CAGR -6.38% x 0.82
+悲观 EPS10 11.019 10y EPS CAGR 0.09% x 1.01
+中性 EPS10 18.010 10y EPS CAGR 5.13% x 1.65
+乐观 EPS10 21.719 10y EPS CAGR 7.12% x 1.99
