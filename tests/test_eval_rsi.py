@@ -192,13 +192,13 @@ class TestJudgeContract(unittest.TestCase):
                 judge_l2._validate_group({"S-02": {"score": score, "reason": "test"}},
                                          [{"id": "S-02", "tier": "S"}], "原文", 5, 4)
 
-    def test_second_bad_ballot_is_judge_failure(self):
+    def test_third_bad_ballot_is_judge_failure(self):
         rubric = judge_l2.load_rubric_config()["rubrics"][:1]
         args = ("fact", rubric, "报告正文", "earnings", {}, "test", "judge", "medium", 5)
         with patch.object(judge_l2, "call_llm", return_value={"text": '{"items":{}}'}) as call:
             with self.assertRaises(adapters.AdapterError):
                 judge_l2._judge_one_group(*args)
-            self.assertEqual(call.call_count, 2)
+            self.assertEqual(call.call_count, 3)
         good = {"text": '{"items":{"R-D01":{"status":"PASS","reason":"验算一致"}}}'}
         with patch.object(judge_l2, "call_llm", side_effect=[{"text": "bad"}, good]):
             result = judge_l2._judge_one_group(*args)
