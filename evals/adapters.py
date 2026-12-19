@@ -34,25 +34,37 @@ class TimeoutAdapterError(AdapterError):
 
 
 def infer_model_family(backend: str, model: Optional[str] = None) -> str:
-    """推断模型家族，用于检测待测模型与裁判模型是否存在同源偏见风险。"""
+    """推断模型家族，用于检测待测模型与裁判模型是否存在同源偏见风险。
+
+    模型 id 形如 ``buddy:minimax-m4``：冒号前的 buddy/trae/monkeycode/minimax 只是
+    中转来源地，不构成家族；家族由 ``:`` 后的模型名开头（deepseek/hy4flash/minimax）
+    决定，后面的数字是版本号。
+    """
     b = (backend or "").lower().strip()
     m = (model or "").lower().strip()
+    base = m.rsplit(":", 1)[-1].strip() if ":" in m else m
     if b == "mock":
         return "mock"
-    if "gemini" in m or "google" in m:
+    if "gemini" in base or "google" in base:
         return "gemini"
-    if "claude" in m or "opus" in m or "sonnet" in m or "haiku" in m:
+    if "claude" in base or "opus" in base or "sonnet" in base or "haiku" in base:
         return "claude"
-    if "minimax" in m or b == "claude-mm":
+    if "minimax" in base or b == "claude-mm":
         return "minimax"
-    if "gpt" in m or "o1" in m or "o3" in m or "o4" in m or "codex" in m or b == "codex":
-        return "openai"
-    if "deepseek" in m:
+    if "hy4flash" in base:
+        return "hy4flash"
+    if "deepseek" in base:
         return "deepseek"
-    if "kimi" in m or "moonshot" in m:
+    if "kimi" in base or "moonshot" in base:
         return "kimi"
-    if "qwen" in m:
+    if "qwen" in base:
         return "qwen"
+    if "glm" in base or "chatglm" in base:
+        return "glm"
+    if "doubao" in base or "seed" in base:
+        return "doubao"
+    if "gpt" in base or "o1" in base or "o3" in base or "o4" in base or "codex" in base or b == "codex":
+        return "openai"
     if b == "anthropic" or b == "claude":
         return "claude"
     if b == "openai":
