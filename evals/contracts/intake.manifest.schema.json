@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "ai-berkshire/intake.manifest.schema.json",
+  "title": "intake.manifest",
+  "description": "投研产物登记契约：把一份已定稿报告按 sha256/profile/as_of/role 登记进评测线，供 calibration / forecast / check 复用。登记不修改已冻结的 evals/calibration/manifest.json。",
+  "type": "object",
+  "required": ["version", "entries"],
+  "properties": {
+    "version": { "type": "string" },
+    "description": { "type": "string" },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "report", "sha256", "profile", "skill", "as_of", "role"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "report": { "type": "string", "minLength": 1 },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "profile": { "type": "string", "enum": ["deep-research", "earnings", "checklist", "wechat"] },
+          "skill": { "type": "string", "minLength": 1 },
+          "as_of": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "role": { "type": "string", "enum": ["calibration_good", "calibration_bad", "forecast"] },
+          "label": { "type": "string", "enum": ["good", "bad"] },
+          "char_count": { "type": "integer" },
+          "l1": { "type": "object" },
+          "registered_at": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    }
+  }
+}

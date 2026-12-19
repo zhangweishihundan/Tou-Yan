@@ -1,0 +1,37 @@
+{
+  "proposal_id": "earnings-review-hold-20261219-221118",
+  "created_at": "2026-12-19T22:11:18",
+  "skill": "earnings-review",
+  "source_decision": {
+    "path": "evals/runs/decision-earnings-review-rsi-20261218-v8.json",
+    "sha256": "d5eb3e3b7489c8627e8d1897c22eb5be0937e18160e080511ea78e99430d3779",
+    "decision": "HOLD",
+    "reasons": [
+      "公开验证题正增益轮次未过半"
+    ],
+    "delta": 12.3,
+    "split_delta": {
+      "dev": 21.85,
+      "validation": 2.75
+    }
+  },
+  "status": "withheld",
+  "change_basis": {
+    "round_deltas": [
+      2.675,
+      21.925
+    ],
+    "validation_round_deltas": [
+      6.75,
+      -1.25
+    ],
+    "delta_without_best_task": 9.116667,
+    "protocol_sha256": "732ca1d0f90a5b2fa4ba7b96992cd64019b6184fbb3f5fef8016eedc6f5b2887"
+  },
+  "gate": {
+    "required": true,
+    "approver": "maintainer",
+    "auto_applied": false
+  },
+  "withheld_reason": "公开验证题正增益轮次未过半"
+}

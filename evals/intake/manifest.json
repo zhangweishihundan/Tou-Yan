@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "google-20261218",
+      "report": "reports/community/Google/谷歌投资研究报告-20261218.md",
+      "sha256": "20cc215d1918b674194a39b15ca89c01bc5a720ba85336a462c46d83e1c24acb",
+      "profile": "deep-research",
+      "skill": "investment-research",
+      "as_of": "2026-12-18",
+      "role": "forecast",
+      "char_count": 47770,
+      "l1": {
+        "checks": {
+          "R-S01": "PASS",
+          "R-S02": "PASS",
+          "R-S03": "PASS",
+          "R-D01": "PASS",
+          "R-W04": "PASS",
+          "R-W05": "PASS"
+        },
+        "failed": [],
+        "signals": {
+          "ai_cliche_count": 0,
+          "ai_cliche_samples": [],
+          "mixed_en_count": 0,
+          "mixed_en_samples": [],
+          "char_count": 47770
+        }
+      },
+      "registered_at": "2026-12-19T22:11:18"
+    }
+  ]
+}

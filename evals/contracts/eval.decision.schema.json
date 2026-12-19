@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "ai-berkshire/eval.decision.schema.json",
+  "title": "eval.decision",
+  "description": "评测裁决契约（只读复用 evals/rsi.py 的 decide()/replay() 输出，不新增裁决逻辑）。本 schema 只约束消费侧需要的字段。",
+  "type": "object",
+  "required": ["decision", "reasons"],
+  "properties": {
+    "decision": { "type": "string", "enum": ["PLAN", "REVIEW", "HOLD", "BLOCK", "INVALID"] },
+    "reasons": { "type": "array", "items": { "type": "string" } },
+    "skill": { "type": "string" },
+    "policy": { "type": "object" },
+    "delta": { "type": "number" },
+    "split_delta": { "type": "object" },
+    "round_deltas": { "type": "array", "items": { "type": "number" } },
+    "validation_round_deltas": { "type": "array", "items": { "type": "number" } },
+    "delta_without_best_task": { "type": "number" },
+    "tasks": { "type": "object" },
+    "protocol_sha256": { "type": "string" },
+    "judge_config": { "type": "object" },
+    "calibration": { "type": "object" },
+    "identities": { "type": "object" },
+    "baseline_runs": { "type": "array", "items": { "type": "string" } },
+    "candidate_runs": { "type": "array", "items": { "type": "string" } }
+  }
+}
