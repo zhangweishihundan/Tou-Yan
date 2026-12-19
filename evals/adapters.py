@@ -16,6 +16,7 @@ import json
 import os
 from pathlib import Path
 import re
+import socket
 import subprocess
 import tempfile
 import time
@@ -33,25 +34,37 @@ class TimeoutAdapterError(AdapterError):
 
 
 def infer_model_family(backend: str, model: Optional[str] = None) -> str:
-    """推断模型家族，用于检测待测模型与裁判模型是否存在同源偏见风险。"""
+    """推断模型家族，用于检测待测模型与裁判模型是否存在同源偏见风险。
+
+    模型 id 形如 ``buddy:minimax-m4``：冒号前的 buddy/trae/monkeycode/minimax 只是
+    中转来源地，不构成家族；家族由 ``:`` 后的模型名开头（deepseek/hy4flash/minimax）
+    决定，后面的数字是版本号。
+    """
     b = (backend or "").lower().strip()
     m = (model or "").lower().strip()
+    base = m.rsplit(":", 1)[-1].strip() if ":" in m else m
     if b == "mock":
         return "mock"
-    if "gemini" in m or "google" in m:
+    if "gemini" in base or "google" in base:
         return "gemini"
-    if "claude" in m or "opus" in m or "sonnet" in m or "haiku" in m:
+    if "claude" in base or "opus" in base or "sonnet" in base or "haiku" in base:
         return "claude"
-    if "minimax" in m or b == "claude-mm":
+    if "minimax" in base or b == "claude-mm":
         return "minimax"
-    if "gpt" in m or "o1" in m or "o3" in m or "o4" in m or "codex" in m or b == "codex":
-        return "openai"
-    if "deepseek" in m:
+    if "hy4flash" in base:
+        return "hy4flash"
+    if "deepseek" in base:
         return "deepseek"
-    if "kimi" in m or "moonshot" in m:
+    if "kimi" in base or "moonshot" in base:
         return "kimi"
-    if "qwen" in m:
+    if "qwen" in base:
         return "qwen"
+    if "glm" in base or "chatglm" in base:
+        return "glm"
+    if "doubao" in base or "seed" in base:
+        return "doubao"
+    if "gpt" in base or "o1" in base or "o3" in base or "o4" in base or "codex" in base or b == "codex":
+        return "openai"
     if b == "anthropic" or b == "claude":
         return "claude"
     if b == "openai":
@@ -61,6 +74,15 @@ def infer_model_family(backend: str, model: Optional[str] = None) -> str:
     return "unknown"
 
 
+def _unique_keys(pairs):
+    obj = {}
+    for key, value in pairs:
+        if key in obj:
+            raise AdapterError("裁判 JSON 包含重复字段")
+        obj[key] = value
+    return obj
+
+
 def extract_json_object(text: str) -> Dict[str, Any]:
     """从模型自由文本输出中稳健提取第一个 JSON 对象。"""
     s = text.strip()
@@ -68,7 +90,7 @@ def extract_json_object(text: str) -> Dict[str, Any]:
         s = re.sub(r"^```(?:json)?\s*", "", s)
         s = re.sub(r"\s*```\s*$", "", s)
     try:
-        obj = json.loads(s)
+        obj = json.loads(s, object_pairs_hook=_unique_keys)
         if isinstance(obj, dict):
             return obj
     except json.JSONDecodeError:
@@ -98,7 +120,7 @@ def extract_json_object(text: str) -> Dict[str, Any]:
                     if depth == 0:
                         candidate = s[start:i + 1]
                         try:
-                            obj = json.loads(candidate)
+                            obj = json.loads(candidate, object_pairs_hook=_unique_keys)
                             if isinstance(obj, dict):
                                 return obj
                         except json.JSONDecodeError:
@@ -141,6 +163,9 @@ def call_llm(
 
 def _call_mock(prompt: str, expect_json: bool = False) -> Dict[str, Any]:
     if expect_json:
+        if "## 报告甲" in prompt and "## 报告乙" in prompt:
+            return {"text": '{"winner":"平局","margin":"无","reason":"mock"}'}
+        prompt = prompt.split("## 待评测报告全文", 1)[0]
         ids = re.findall(r'"id":\s*"([RS]-[A-Z0-9]+)"', prompt)
         results = {}
         for rid in ids:
@@ -336,7 +361,12 @@ def _call_openai_http(
     if system_prompt:
         messages.append({"role": "system", "content": system_prompt})
     messages.append({"role": "user", "content": prompt})
-    payload: Dict[str, Any] = {"model": use_model, "messages": messages, "temperature": 0}
+    payload: Dict[str, Any] = {
+        "model": use_model,
+        "messages": messages,
+        "temperature": 0,
+        "max_tokens": int(os.environ.get("EVAL_OPENAI_MAX_TOKENS") or 4096),
+    }
     if expect_json:
         payload["response_format"] = {"type": "json_object"}
 
@@ -356,8 +386,18 @@ def _call_openai_http(
     except urllib.error.HTTPError as exc:
         err_body = exc.read().decode("utf-8", errors="replace")[:400]
         raise AdapterError(f"OpenAI 兼容接口 HTTP {exc.code}：{err_body}") from exc
+    except (TimeoutError, socket.timeout) as exc:
+        raise TimeoutAdapterError(f"OpenAI 兼容接口调用超时（{timeout}s）") from exc
+    except urllib.error.URLError as exc:
+        raise AdapterError(f"OpenAI 兼容接口网络错误：{exc}") from exc
     duration = time.monotonic() - t0
-    content = body["choices"][0]["message"]["content"]
+    choice = body["choices"][0]
+    content = choice["message"].get("content") or ""
+    finish = choice.get("finish_reason")
+    if not content.strip():
+        raise AdapterError(f"OpenAI 兼容接口返回空内容（finish_reason={finish}）")
+    if finish == "length":
+        raise AdapterError("OpenAI 兼容接口输出被截断（finish_reason=length，可调大 EVAL_OPENAI_MAX_TOKENS）")
     return {
         "text": content,
         "duration_s": round(duration, 2),
@@ -419,7 +459,7 @@ def _parse_last_json_line(stdout: str) -> Dict[str, Any]:
         s = line.strip()
         if s.startswith("{") and s.endswith("}"):
             try:
-                obj = json.loads(s)
+                obj = json.loads(s, object_pairs_hook=_unique_keys)
                 if isinstance(obj, dict):
                     return obj
             except json.JSONDecodeError:
