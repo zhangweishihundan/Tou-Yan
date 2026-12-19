@@ -74,12 +74,12 @@ def _whole_number(text: str, start: int, end: int) -> bool:
             start -= 1
         prev = text[start - 1]
         if prev.isdigit() or prev in "-−﹣－+＋±~～≈<>＜＞﹥﹤≤≥" or (
-                prev in "." and start > 1 and text[start - 2].isdigit()):
+                prev in ".," and start > 1 and text[start - 2].isdigit()):
             return False
     if text[end - 1].isdigit() and end < len(text):
         nxt = text[end]
         if nxt.isdigit() or nxt in "%％‰" or text.startswith("bp", end) or (
-                nxt in "." and end + 1 < len(text) and text[end + 1].isdigit()):
+                nxt in ".," and end + 1 < len(text) and text[end + 1].isdigit()):
             return False
     return True
 
